@@ -147,7 +147,6 @@ export default function Home() {
         <AnimatedSection className="absolute inset-0">
           <Image src="/image 23.png" alt="" width={1946} height={799} priority sizes="100vw" className="absolute left-1/2 top-0 h-[799px] w-[1946px] max-w-none -translate-x-1/2 object-fill" />
         </AnimatedSection>
-        <div className="absolute inset-0" style={{ background: 'linear-gradient(180deg, rgba(255, 130, 49, 0.76) 0%, rgba(251, 169, 78, 0.76) 100%)' }} />
         <div aria-hidden="true" className="absolute right-[8%] top-[5%] aspect-[538/511] w-[clamp(9rem,18vw,21rem)] opacity-30">
           <Image src="/image 12.png" alt="" fill sizes="(min-width: 1024px) 21rem, 18vw" className="object-contain" />
         </div>
