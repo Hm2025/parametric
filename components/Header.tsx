@@ -57,28 +57,28 @@ export default function Header() {
 
   const expertiseMenu = [
     {
-      slug: 'special-situations-advisory',
-      title: 'Investigation',
-      description: 'We strengthen the structures, policies, and programs that help',
-      image: '/images/invist.png',
-    },
-    {
-      slug: 'dispute-resolution',
-      title: 'Intelligence',
-      description: 'We uncover the wider context behind complex situations, identifying',
-      image: '/images/intell.png',
-    },
-    {
       slug: 'regulatory-and-compliance',
       title: 'Investigation',
-      description: 'We strengthen the structures, policies, and programs that help',
+      description: 'Senior practitioners test the allegation and follow the facts wherever they lead.',
       image: '/images/gov.png',
+    },
+    {
+      slug: 'special-situations-advisory',
+      title: 'Governance',
+      description: 'Review controls, policies, and procedures against current law.',
+      image: '/images/invist.png',
     },
     {
       slug: 'forensic-investigations-and-intelligence',
       title: 'Advisory',
-      description: 'We help organizations make consequential decisions that protect reputation',
+      description: 'Advising organizations through criminal and regulatory investigations.',
       image: '/images/advisory.png',
+    },
+    {
+      slug: 'dispute-resolution',
+      title: 'Training',
+      description: 'Focused, practical programmes for compliance professionals.',
+      image: '/images/intell.png',
     },
   ]
 
@@ -150,7 +150,7 @@ export default function Header() {
                         <div className="absolute inset-x-8 bottom-8 z-10">
                           <p className="mb-3 text-[11px] font-medium uppercase tracking-[0.26em] text-white/70">Our services</p>
                           <p className="max-w-[15rem] text-4xl leading-[0.92] tracking-[-0.05em] text-white" style={{ fontFamily: 'var(--font-effra), sans-serif', fontWeight: 300 }}>
-                            Clarity when complexity matters.
+                            Clarity for the decisions that matter most
                           </p>
                         </div>
                       </div>

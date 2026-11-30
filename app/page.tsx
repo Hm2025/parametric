@@ -4,10 +4,10 @@ import AnimatedSection from '@/components/AnimatedSection'
 import { allArticles } from '@/lib/data'
 
 const expertise = [
-  { slug: 'special-situations-advisory', title: <>Investigation</>, description: 'We strengthen the\nstructures, policies, and\nprograms that help' },
-  { slug: 'dispute-resolution', title: <>Intelligence</>, description: 'We uncover the wider\ncontext behind complex\nsituations, identifying' },
-  { slug: 'regulatory-and-compliance', title: <>Investigation</>, description: 'We strengthen the\nstructures, policies, and\nprograms that help' },
-  { slug: 'forensic-investigations-and-intelligence', title: <>Advisory</>, description: 'We help organizations\nmake consequential\ndecisions that protect\nreputation' },
+  { slug: 'regulatory-and-compliance', title: <>Investigation</>, description: 'Senior practitioners with backgrounds in economic crime law, police investigation, and forensic accounting test the allegation quickly and follow the facts wherever they lead.' },
+  { slug: 'special-situations-advisory', title: <>Governance</>, description: 'We review your controls, policies, and speak-up procedures against current law, including the UK failure to prevent fraud offense.' },
+  { slug: 'forensic-investigations-and-intelligence', title: <>Advisory</>, description: 'We advise organizations facing criminal or regulatory investigations. Drawing on first-hand experience within law enforcement agencies and regulatory bodies.' },
+  { slug: 'dispute-resolution', title: <>Training</>, description: 'Good investigations depend on skilled investigators. We our clients, set up and train their compliance professionals through focused, interactive programmes.' },
   { slug: 'reputation-management-and-crisis-response', title: <>Reputation Management<br />and Crisis Response</>, description: 'Multidisciplinary teams dealing with actions and events that threaten businesses, brands, and personal reputations.' },
   { slug: 'fintech-and-digital-assets-advisory', title: <>Fintech and Digital<br />Assets Advisory</>, description: 'Advice on regulation, investigations, digital assets, and complex cryptocurrency disputes.' },
   { slug: 'civil-fraud', title: <>Civil<br />Fraud</>, description: 'Expertise in civil fraud-related investigations, litigation, asset tracing, and recovery.' },
@@ -40,8 +40,8 @@ export default function Home() {
         <div className="relative z-10 mx-auto flex min-h-[calc(100vh-6rem)] max-w-content items-center justify-center lg:min-h-[calc(100vh-8rem)]">
           <AnimatedSection className="w-full">
             <h1 className="mx-auto text-center text-sand transition-transform duration-700 hover:scale-[1.01]" style={{ fontFamily: 'Montserrat, sans-serif', fontWeight: 400, fontStyle: 'normal', fontSize: '80px', lineHeight: '112%', letterSpacing: '-0.01em', textAlign: 'center' }}>
-              <span className="block">We operate where the</span>
-              <span className="block">stakes are highest.</span>
+              <span className="block">Independent counsel when organizational decisions</span>
+              <span className="block">matter most.</span>
             </h1>
           </AnimatedSection>
         </div>
@@ -59,22 +59,22 @@ export default function Home() {
           <div className="grid min-w-0 items-start gap-8 lg:grid-cols-2 lg:gap-x-10 lg:gap-y-10 2xl:grid-cols-[363px_480px_478px] 2xl:justify-between 2xl:gap-0 2xl:pl-[18px] 2xl:pt-[47px]">
             <AnimatedSection className="min-w-0 lg:col-span-2 2xl:col-span-1">
               <h3 className="m-0 max-w-[363px] text-[clamp(2rem,2.08vw,2.5rem)] font-normal leading-[1.35] tracking-[0.02em] text-[#250238] 2xl:text-[40px]" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-                <span className="block">We operate</span>
-                <span className="block">where the stakes</span>
-                <span className="block">are highest.</span>
+                <span className="block">Evidentiary rigour.</span>
+                <span className="block">Uncompromised</span>
+                <span className="block">independence.</span>
               </h3>
             </AnimatedSection>
 
             <AnimatedSection delay={0.15} className="min-w-0">
               <div className="grid gap-8 2xl:gap-[68px]">
                 <p className="m-0 text-[clamp(1rem,1.05vw,1.25rem)] leading-[1.45] tracking-[0.02em] 2xl:text-[20px]">
-                  Every organization will eventually face a situation that tests its judgment in ways it did not anticipate, whether that takes the form of an allegation, a regulatory inquiry, financial misconduct, a governance failure, or risks that have embedded themselves within everyday operations without attracting attention until they surface under circumstances no one would have chosen.
+                  In an era of heightened regulatory scrutiny and complex cross-border exposure, the margin for error in corporate governance has never been thinner. When whistleblowers emerge, regulators inquire, internal legal teams face immense pressure to establish the facts swiftly, discreetly, and with defensible clarity.
                 </p>
                 <p className="m-0 text-[clamp(1rem,1.05vw,1.25rem)] leading-[1.45] tracking-[0.02em] 2xl:hidden">
-                  What determines how an organization emerges from that moment is the quality of the decisions it makes while the uncertainty is still unresolved, and that quality depends on more than technical expertise alone.
+                  It is within this increasingly complex institutional landscape that ParametricGC operates. We work alongside general counsel, boards, and compliance executives, providing the objective insight and seasoned judgement required to navigate sensitive financial fraud investigations, corporate intelligence, governance reviews, and strategic risk advisory.
                 </p>
                 <p className="m-0 hidden text-[20px] leading-[1.45] tracking-[0.02em] 2xl:block">
-                  What determines how an organization emerges from that moment is the quality of the decisions it makes while the uncertainty is
+                  It is within this increasingly complex institutional landscape that ParametricGC operates. We work alongside general counsel, boards, and compliance executives, providing the objective insight and seasoned judgement required to navigate sensitive financial fraud investigations, corporate intelligence, governance reviews, and strategic risk advisory.
                 </p>
               </div>
             </AnimatedSection>
@@ -82,13 +82,16 @@ export default function Home() {
             <AnimatedSection delay={0.2} className="min-w-0">
               <div className="grid gap-8 2xl:gap-[68px]">
                 <p className="m-0 text-[clamp(1rem,1.05vw,1.25rem)] leading-[1.45] tracking-[0.02em] 2xl:hidden">
-                  It depends on the ability to establish facts without assumption, interpret complexity without adding to it, and provide counsel that remains sound when the consequences reach beyond legal and regulatory exposure into reputation, stakeholder confidence, and the long-term trajectory of the organization itself.
+                  Free from the audit conflicts and institutional bureaucracy often associated with larger firms, our work is guided by evidentiary rigour, professional integrity, and a commitment to findings that withstand regulatory examination.
+                </p>
+                <p className="m-0 text-[clamp(1rem,1.05vw,1.25rem)] leading-[1.45] tracking-[0.02em] 2xl:hidden">
+                  We maintain a deliberately senior-led approach to every engagement, ensuring that the experience, insight, and judgement brought to bear at the outset remain consistent throughout. This continuity reflects our commitment to the highest standards of professional stewardship, discretion, and evidentiary rigour.
                 </p>
                 <p className="m-0 hidden text-[20px] leading-[1.45] tracking-[0.02em] 2xl:block">
-                  still unresolved, and that quality depends on more than technical expertise alone. It depends on the ability to establish facts without assumption, interpret complexity without adding to it, and provide counsel that remains sound when the consequences reach beyond legal and regulatory exposure into reputation, stakeholder confidence, and the long-term trajectory of the organization itself.
+                  Free from the audit conflicts and institutional bureaucracy often associated with larger firms, our work is guided by evidentiary rigour, professional integrity, and a commitment to findings that withstand regulatory examination.
                 </p>
-                <p className="m-0 text-[clamp(1rem,1.05vw,1.25rem)] leading-[1.45] tracking-[0.02em] 2xl:text-[20px]">
-                  This is the space in which ParametricGC operates, and it is the standard to which every engagement we undertake is held.
+                <p className="m-0 hidden text-[20px] leading-[1.45] tracking-[0.02em] 2xl:block">
+                  We maintain a deliberately senior-led approach to every engagement, ensuring that the experience, insight, and judgement brought to bear at the outset remain consistent throughout. This continuity reflects our commitment to the highest standards of professional stewardship, discretion, and evidentiary rigour.
                 </p>
               </div>
             </AnimatedSection>
@@ -103,18 +106,19 @@ export default function Home() {
             <div className="mt-4 h-px w-full bg-[#FF9933]" />
           </div>
 
-          <div className="grid items-start gap-8 lg:grid-cols-[0.72fr_1.6fr] lg:gap-10">
+          <div className="grid items-start gap-8 lg:grid-cols-[520px_minmax(0,1fr)] lg:gap-10">
             <AnimatedSection>
-              <h2 className="max-w-[9ch] text-white" style={{
+              <h2 className="max-w-none whitespace-nowrap text-white" style={{
                 fontFamily: 'var(--font-effra), sans-serif',
                 fontWeight: 300,
                 fontStyle: 'normal',
-                fontSize: 'clamp(2.6rem, 3vw, 4.2rem)',
-                lineHeight: '0.94',
+                fontSize: 'clamp(2.25rem, 2.5vw, 3.4rem)',
+                lineHeight: '1.35',
                 letterSpacing: '-0.05em',
                 margin: 0,
               }}>
-                Expertise for consequential decisions.
+                <span className="block">Trusted by multinationals</span>
+                <span className="block">and international institutions</span>
               </h2>
             </AnimatedSection>
 
@@ -130,9 +134,9 @@ export default function Home() {
                     <div className="relative flex flex-1 flex-col justify-start bg-[#3F075E] px-5 pb-6 pt-8 text-white transition-all duration-300 group-hover:bg-[#4A0B68] sm:px-6 sm:pb-7 sm:pt-9">
                       <div>
                         <h3 className="mb-3 text-[clamp(1.4rem,1.5vw,2.1rem)] leading-[1.1] tracking-[-0.04em] transition-transform duration-300 group-hover:translate-x-0.5" style={{ fontFamily: 'var(--font-effra), sans-serif', fontWeight: 300 }}>
-                          {index === 0 ? 'Governance' : item.title}
+                          {item.title}
                         </h3>
-                        <p className="max-w-[18ch] text-sm leading-relaxed text-white/80 transition-opacity duration-300 group-hover:text-white">{index === 0 ? 'We assess allegations of\nfraud, corruption, money\nlaundering, and\neconomic' : item.description}</p>
+                        <p className="max-w-[18ch] text-sm leading-relaxed text-white/80 transition-opacity duration-300 group-hover:text-white">{item.description}</p>
                       </div>
                     </div>
                   </div>

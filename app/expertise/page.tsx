@@ -4,10 +4,10 @@ import AnimatedSection from '@/components/AnimatedSection'
 import { services } from '@/lib/data'
 
 const primaryServices = [
-  { slug: 'special-situations-advisory', title: 'Investigation', description: 'We strengthen the\nstructures, policies, and\nprograms that help', image: '/images/invist.png' },
-  { slug: 'dispute-resolution', title: 'Intelligence', description: 'We uncover the wider\ncontext behind complex\nsituations, identifying', image: '/images/intell.png' },
-  { slug: 'regulatory-and-compliance', title: 'Investigation', description: 'We strengthen the\nstructures, policies, and\nprograms that help', image: '/images/gov.png' },
-  { slug: 'forensic-investigations-and-intelligence', title: 'Advisory', description: 'We help organizations\nmake consequential\ndecisions that protect\nreputation', image: '/images/advisory.png' },
+  { slug: 'regulatory-and-compliance', title: 'Investigation', description: 'Senior practitioners with backgrounds in economic crime law, police investigation, and forensic accounting test the allegation quickly and follow the facts wherever they lead.', image: '/images/gov.png' },
+  { slug: 'special-situations-advisory', title: 'Governance', description: 'We review your controls, policies, and speak-up procedures against current law, including the UK failure to prevent fraud offense.', image: '/images/invist.png' },
+  { slug: 'forensic-investigations-and-intelligence', title: 'Advisory', description: 'We advise organizations facing criminal or regulatory investigations. Drawing on first-hand experience within law enforcement agencies and regulatory bodies.', image: '/images/advisory.png' },
+  { slug: 'dispute-resolution', title: 'Training', description: 'Good investigations depend on skilled investigators. We our clients, set up and train their compliance professionals through focused, interactive programmes.', image: '/images/intell.png' },
 ]
 
 const focusAreas = [
