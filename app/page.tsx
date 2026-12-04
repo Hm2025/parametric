@@ -41,7 +41,7 @@ export default function Home() {
         <div className="relative z-10 mx-auto flex min-h-[calc(100vh-6rem)] max-w-content items-center justify-center lg:min-h-[calc(100vh-8rem)]">
           <AnimatedSection className="w-full">
             <h1 className="mx-auto text-center text-sand transition-transform duration-700 hover:scale-[1.01]" style={{ fontFamily: 'Montserrat, sans-serif', fontWeight: 400, fontStyle: 'normal', fontSize: '80px', lineHeight: '112%', letterSpacing: '-0.01em', textAlign: 'center' }}>
-              <span className="block">Independent investigations and advisory expertise for complex, consequential decisions.</span>
+              <span className="block">Independent expertise and Clarity for the decisions that matter</span>
             </h1>
           </AnimatedSection>
         </div>
