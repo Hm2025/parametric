@@ -78,7 +78,7 @@ export default function Header() {
       slug: 'dispute-resolution',
       title: 'Training',
       description: 'Practical training to strengthen investigation, compliance, and governance capability.',
-      image: '/images/intell.png',
+      image: '/traning.jpeg',
     },
   ]
 
