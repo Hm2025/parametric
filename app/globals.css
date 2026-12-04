@@ -46,6 +46,18 @@ p, li, a, span {
   font-weight: 300;
 }
 
+p:not(.small-title),
+li,
+dd,
+dt,
+blockquote,
+figcaption {
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 20px !important;
+  font-weight: 300 !important;
+  line-height: 145% !important;
+}
+
 ::selection {
   background: var(--text-color);
   color: var(--bg-color);
