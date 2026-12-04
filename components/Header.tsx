@@ -60,7 +60,7 @@ export default function Header() {
       slug: 'regulatory-and-compliance',
       title: 'Investigation',
       description: 'Independent investigations into fraud, misconduct, corruption, and sensitive organizational issues.',
-      image: '/images/gov.png',
+      image: '/govern1.jpeg',
     },
     {
       slug: 'special-situations-advisory',
