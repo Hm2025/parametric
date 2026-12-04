@@ -156,7 +156,7 @@ export default function Home() {
         </AnimatedSection>
         <div className="relative z-10 mx-auto flex min-h-[520px] max-w-[1920px] items-start px-[clamp(2rem,11vw,13rem)] pb-12 pt-[clamp(4.5rem,10vh,5.5rem)] lg:min-h-[620px] lg:pb-16 lg:pt-[72px]">
           <AnimatedSection delay={1.8} className="w-full">
-            <blockquote className="approach-copy m-0 max-w-[760px] text-left text-[clamp(1.75rem,1.9vw,2.25rem)] font-medium leading-[1.35] tracking-[0.02em] text-[#240237] transition-[transform,text-shadow] duration-500 lg:max-w-[700px] lg:text-[36px]">
+            <blockquote className="approach-copy m-0 max-w-[760px] text-left text-[clamp(1.75rem,1.9vw,2.25rem)] font-medium leading-[1.35] tracking-[0.02em] text-white transition-[transform,text-shadow] duration-500 lg:max-w-[700px] lg:text-[36px]">
               Every engagement is different! We adapt to the context and complexity of each assignment, but our objective remains consistent: independent judgement, evidentiary rigour, and findings that support sound, defensible decisions.
             </blockquote>
           </AnimatedSection>
