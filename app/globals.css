@@ -58,6 +58,15 @@ figcaption {
   line-height: 145% !important;
 }
 
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Montserrat', sans-serif !important;
+}
+
 ::selection {
   background: var(--text-color);
   color: var(--bg-color);
