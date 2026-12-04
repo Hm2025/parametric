@@ -66,7 +66,7 @@ export default function Header() {
       slug: 'special-situations-advisory',
       title: 'Governance',
       description: 'Strengthening governance frameworks and controls to prevent misconduct.',
-      image: '/images/invist.png',
+      image: '/govern1.jpeg',
     },
     {
       slug: 'forensic-investigations-and-intelligence',
