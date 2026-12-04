@@ -30,9 +30,9 @@ export interface TeamMember {
 }
 
 export const services: Service[] = [
-  { slug: 'special-situations-advisory', title: 'Special Situations Advisory', shortDesc: 'Strategic counsel and hands-on support from experienced experts in complex legal, commercial, regulatory, and reputational crises.', icon: 'special-situations', image: '/images/Impartial-Investigation-1.webp' },
-  { slug: 'dispute-resolution', title: 'Dispute Resolution', shortDesc: 'Commercial litigation, arbitration, and mediation across multiple jurisdictions.', icon: 'dispute', image: '/images/careers-feature.png' },
-  { slug: 'regulatory-and-compliance', title: 'Regulatory and Compliance', shortDesc: 'Deep expertise in regulatory compliance for both contentious and non-contentious situations in today’s complex global environment.', icon: 'regulatory', image: '/images/careers-hero.png' },
+  { slug: 'special-situations-advisory', title: 'Governance', shortDesc: 'Practical governance frameworks, compliance programmes, and structures that strengthen accountability and withstand scrutiny.', icon: 'special-situations', image: '/govern1.jpeg' },
+  { slug: 'dispute-resolution', title: 'Training', shortDesc: 'Practical training that strengthens investigation, compliance, governance, and risk management capabilities.', icon: 'dispute', image: '/traning.jpeg' },
+  { slug: 'regulatory-and-compliance', title: 'Investigation', shortDesc: 'Independent, evidence-led investigations into fraud, misconduct, corruption, and sensitive organisational concerns.', icon: 'regulatory', image: '/invistage.jpeg' },
   { slug: 'forensic-investigations-and-intelligence', title: 'Forensic Investigations and Intelligence', shortDesc: 'A holistic approach to the management of legal, regulatory, commercial, and reputational risks.', icon: 'forensic', image: '/images/people-hero.jpg' },
   { slug: 'reputation-management-and-crisis-response', title: 'Reputation Management and Crisis Response', shortDesc: 'Multidisciplinary teams dealing with actions and events that threaten businesses, brands, and personal reputations.', icon: 'reputation', image: '/images/bg1.avif' },
   { slug: 'fintech-and-digital-assets-advisory', title: 'Fintech and Digital Assets Advisory', shortDesc: 'Advice on regulation, investigations, digital assets, and complex cryptocurrency disputes.', icon: 'fintech', image: '/images/bg1.avif' },
@@ -53,7 +53,6 @@ export const team: TeamMember[] = [
   { slug: 'sarah-chen', name: 'Sarah Chen', title: 'Managing Partner', image: '/placeholder-team-1.jpg', bio: 'Sarah advises on complex cross-border transactions and leads the firm&apos;s strategic growth initiatives.', email: 's.chen@parametric-legal.com' },
   { slug: 'james-whitfield', name: 'James Whitfield', title: 'Senior Partner, Finance', image: '/placeholder-team-2.jpg', bio: 'James specialises in structured finance, leveraged acquisition facilities, and debt capital markets.', email: 'j.whitfield@parametric-legal.com' },
   { slug: 'elena-rossi', name: 'Elena Rossi', title: 'Partner, Private Client', image: '/placeholder-team-3.jpg', bio: 'Elena leads the private client practice, advising UHNW families on succession, trusts, and tax.', email: 'e.rossi@parametric-legal.com' },
-  { slug: 'michael-adeyemi', name: 'Michael Adeyemi', title: 'Partner, Dispute Resolution', image: '/placeholder-team-4.jpg', bio: 'Michael has represented clients in ICC, LCIA, and UNCITRAL arbitrations across three continents.', email: 'm.adeyemi@parametric-legal.com' },
 ]
 
 export const legalPages = [

@@ -18,7 +18,7 @@ const effra = localFont({
 
 export const metadata: Metadata = {
   title: 'Parametric — Legal & Professional Services',
-  description: 'A premium law firm providing corporate, dispute resolution, finance, and private client services.',
+  description: 'Parametric Global Consulting provides investigations, governance, strategic advisory, and specialist training services.',
   icons: {
     icon: '/images/Parametric Logo/PNG/Parametric Logo on Purple.png',
   },

@@ -57,16 +57,16 @@ export default function Header() {
 
   const expertiseMenu = [
     {
-      slug: 'regulatory-and-compliance',
-      title: 'Investigation',
-      description: 'Independent investigations into fraud, misconduct, corruption, and sensitive organizational issues.',
-      image: '/invistage.jpeg',
-    },
-    {
       slug: 'special-situations-advisory',
       title: 'Governance',
       description: 'Strengthening governance frameworks and controls to prevent misconduct.',
       image: '/govern1.jpeg',
+    },
+    {
+      slug: 'regulatory-and-compliance',
+      title: 'Investigation',
+      description: 'Independent investigations into fraud, misconduct, corruption, and sensitive organizational issues.',
+      image: '/invistage.jpeg',
     },
     {
       slug: 'forensic-investigations-and-intelligence',

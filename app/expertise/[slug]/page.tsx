@@ -23,14 +23,106 @@ const investigationFocusAreas = [
   },
 ]
 
+const trainingAreas = [
+  {
+    title: 'Investigative Skills and Techniques',
+    text: 'Equipping professionals with the knowledge and practical skills to plan and conduct investigations, gather and assess evidence, interview relevant individuals and document findings.',
+  },
+  {
+    title: 'Fraud, Corruption and Economic Crime',
+    text: 'Building awareness and understanding of financial misconduct, bribery, corruption, money laundering and how to identify and respond to potential concerns.',
+  },
+  {
+    title: 'Compliance and Risk Management',
+    text: 'Strengthening the capabilities of compliance teams and employees to identify regulatory risks, understand obligations and support effective control frameworks.',
+  },
+  {
+    title: 'Governance and Accountability',
+    text: 'Helping boards, executives and management teams understand their governance responsibilities, oversight obligations and roles in promoting accountability.',
+  },
+  {
+    title: 'Whistleblowing and Internal Reporting',
+    text: 'Equipping relevant personnel to manage disclosures appropriately, assess concerns and support effective reporting and escalation procedures.',
+  },
+]
+
+const trainingApproach = [
+  { step: '01', title: 'Understand', text: 'Build knowledge of relevant risks, responsibilities and requirements.' },
+  { step: '02', title: 'Develop', text: 'Strengthen the technical skills and professional judgement needed to respond effectively.' },
+  { step: '03', title: 'Apply', text: 'Practise through relevant scenarios, case studies and interactive exercises.' },
+  { step: '04', title: 'Strengthen', text: 'Embed learning into everyday processes, decisions and organisational practices.' },
+]
+
+const governanceAreas = [
+  {
+    title: 'Compliance Programme Design and Development',
+    text: "Developing and strengthening compliance programmes that reflect an organisation's operating environment, risk exposure and regulatory obligations.",
+  },
+  {
+    title: 'Policies and Procedures',
+    text: 'Creating, reviewing and updating internal policies and procedures to support accountability, consistency and effective organisational controls.',
+  },
+  {
+    title: 'Governance Structures and Board Advisory',
+    text: 'Advising on governance arrangements, oversight responsibilities and structures that support effective decision-making and accountability.',
+  },
+  {
+    title: 'Regulatory Risk Assessment',
+    text: 'Assessing regulatory exposure, identifying governance gaps and evaluating the effectiveness of existing compliance and control frameworks.',
+  },
+  {
+    title: 'Remediation Planning',
+    text: 'Helping organisations address weaknesses identified through investigations, regulatory findings or internal reviews.',
+  },
+]
+
+const governanceApproach = [
+  { step: '01', title: 'Assess', text: 'Understand existing frameworks, controls and governance gaps.' },
+  { step: '02', title: 'Strengthen', text: 'Develop or improve policies, procedures and compliance programmes.' },
+  { step: '03', title: 'Implement', text: 'Support training, organisational adoption and effective oversight.' },
+  { step: '04', title: 'Monitor', text: 'Establish mechanisms to assess progress and sustain improvements.' },
+]
+
+const investigationAreas = [
+  {
+    title: 'Fraud and Financial Misconduct',
+    text: 'Examining allegations involving financial irregularities, misappropriation, procurement concerns, accounting issues and other forms of economic crime.',
+  },
+  {
+    title: 'Corruption and Bribery',
+    text: 'Investigating suspected corruption, improper payments, conflicts of interest and conduct that may expose an organisation to regulatory or reputational risk.',
+  },
+  {
+    title: 'Whistleblowing and Protected Disclosures',
+    text: 'Providing a credible, independent process for assessing disclosures and sensitive allegations raised by employees or other stakeholders.',
+  },
+  {
+    title: 'Workplace and Professional Misconduct',
+    text: 'Establishing facts in sensitive workplace matters, including conduct concerns involving senior personnel, management or regulated professionals.',
+  },
+  {
+    title: 'Third-Party and Supply Chain Concerns',
+    text: 'Investigating issues arising through suppliers, partners, intermediaries and other relationships that create organisational exposure.',
+  },
+]
+
+const investigationApproach = [
+  { step: '01', title: 'Define', text: 'Establish the scope, issues to be examined and terms that will protect the integrity of the process.' },
+  { step: '02', title: 'Preserve', text: 'Secure relevant records, data and evidence while maintaining appropriate confidentiality.' },
+  { step: '03', title: 'Investigate', text: 'Test information through document review, interviews and carefully reasoned forensic analysis.' },
+  { step: '04', title: 'Resolve', text: 'Deliver clear, evidence-led findings and practical options for disciplinary, regulatory or remedial action.' },
+]
+
 const servicePageContent = {
   'dispute-resolution': {
-    title: 'Intelligence',
-    image: '/images/Targeted-Tailored-Training-1.webp',
+    title: 'Training',
+    image: '/traning.jpeg',
     paragraphs: [
-      'Informed decisions require a thorough understanding of the context in which a situation has developed and not only the facts that sit immediately in front of the organization. Our intelligence practice exists because the most significant risks an organization faces are often embedded in relationships, commercial structures, and operational patterns that do not surface through standard due diligence or internal review processes.',
-      'We help clients understand the individuals, entities, financial flows, and risk indicators connected to a matter, drawing on open-source research, structured analysis, and investigative methodology to build a picture that is detailed enough to act on and documented enough to defend. This work supports pre-transactional and ongoing due diligence, risk assessment ahead of significant commercial or strategic decisions, counterparty and supply chain analysis, and the background intelligence that shapes how an investigation, a governance review, or a regulatory response is ultimately designed and conducted.',
-      'In practice: A financial institution considering a strategic partnership in a new market engaged ParametricGC to conduct enhanced due diligence on the prospective counterparty. Our intelligence work identified undisclosed beneficial ownership structures and connections to previously sanctioned entities, enabling the client to make an informed decision before the transaction progressed to a point where withdrawal would have carried significant commercial and reputational cost.',
+      'Building the capabilities to manage risk and strengthen accountability.',
+      'Effective governance and compliance depend not only on the frameworks organisations establish, but also on the knowledge and capabilities of the people responsible for putting them into practice.',
+      'Parametric Global Consulting designs and delivers practical training programmes that equip organisations and their people with the skills, knowledge and judgement needed to manage complex risks, conduct effective investigations and strengthen compliance and governance functions.',
+      'Drawing on experience across law, investigations, forensic accounting, compliance and regulatory environments, we translate specialist knowledge into relevant, practical learning that reflects the challenges organisations face.',
+      'Parametric GC designs and delivers tailored training programmes to help organisations strengthen the knowledge and practical capabilities of their teams across investigative, compliance and governance functions.',
     ],
   },
   'regulatory-and-compliance': {
@@ -64,82 +156,413 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
   if (slug === 'special-situations-advisory') {
     return (
       <>
-        <section className="article-hero relative -mt-[6rem] flex items-end bg-navy pt-[6rem] lg:-mt-[8rem] lg:pt-[8rem]">
-          <div className="mx-auto max-w-content w-full">
+        <section className="article-hero relative -mt-[6rem] flex min-h-[620px] items-end overflow-hidden bg-navy pt-[6rem] lg:-mt-[8rem] lg:min-h-[680px] lg:pt-[8rem]">
+          <Image src="/govern1.jpeg" alt="Governance and organisational accountability" fill priority sizes="100vw" className="object-cover object-center" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#180721]/95 via-[#180721]/65 to-[#180721]/10" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#180721]/75 via-transparent to-transparent" />
+          <div className="relative z-10 mx-auto w-full max-w-content pb-16 lg:pb-20">
             <AnimatedSection>
-              <p className="small-title mb-4 text-white/70">Investigations</p>
-              <h1 className="h1-display text-sand">Investigations</h1>
+              <p className="small-title mb-5 text-[#FF9933]">Parametric GC capabilities</p>
+              <h1 className="max-w-[12ch] text-sand" style={{ fontSize: 'clamp(3.5rem,7vw,7.5rem)', lineHeight: '0.92', letterSpacing: '-0.055em' }}>Governance</h1>
+              <p className="mt-7 max-w-[43rem] text-sand/90" style={{ fontSize: 'clamp(1.25rem,2vw,1.75rem)', lineHeight: '1.35' }}>
+                Stronger governance. Greater organisational accountability.
+              </p>
             </AnimatedSection>
           </div>
         </section>
 
-        <section className="section-padding bg-white pt-16 text-navy lg:pt-24">
-          <div className="mx-auto max-w-content">
+        <section className="bg-white px-[var(--side-padding)] py-20 text-navy lg:py-28">
+          <div className="mx-auto max-w-[1459px]">
             <AnimatedSection>
-              <div className="mb-12 border-b border-navy/20 pb-4">
-                <p className="small-title text-navy/70">Overview</p>
-              </div>
-            </AnimatedSection>
-
-            <div className="space-y-8 lg:space-y-12">
-              <AnimatedSection>
-                <div className="article-feature relative aspect-[1104/627] overflow-hidden border border-navy/15 bg-navy/5">
-                  <Image src="/images/Impartial-Investigation-1.webp" alt="Special Situations Advisory" fill sizes="(min-width: 1552px) 1104px, 100vw" className="object-cover" />
-                  <span className="article-feature-overlay" aria-hidden="true" />
+              <div className="grid items-start gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
+                <p className="small-title text-navy/60">Governance shaped for scrutiny</p>
+                <div className="max-w-[48rem] space-y-6">
+                  <p className="text-[clamp(1.35rem,2vw,2rem)] leading-[1.35] tracking-[-0.02em]">
+                    Governance is shaped by the decisions an organisation makes consistently, particularly when those decisions are subject to scrutiny.
+                  </p>
+                  <p>
+                    Effective governance requires more than policies and procedures; it demands structures, controls and practices that reflect how an organisation operates and provide a sound basis for accountability.
+                  </p>
+                  <p>
+                    Parametric Global Consulting advises businesses and institutions on the governance frameworks, policies and compliance programmes needed to manage risk, meet regulatory expectations and strengthen organisational oversight.
+                  </p>
                 </div>
-              </AnimatedSection>
-
-              <AnimatedSection delay={0.15}>
-                <article className="article-copy">
-                  <div>
-                    <p>
-                    When an allegation of fraud, corruption, money laundering, or other form of economic crime comes to light, the credibility of the organization&apos;s response is as important as the substance of that response. ParametricGC conducts investigations that are independent by design and defensible by the standard to which they are held, establishing facts through evidence rather than assumption and delivering findings that withstand internal, regulatory, and legal examination.
-                    </p>
-                    <p>
-                    Our investigative work encompasses fraud and financial misconduct, corruption and bribery, money laundering and proceeds of crime, whistleblower and protected disclosure allegations, workplace misconduct carrying regulatory or reputational consequences, and concerns arising from third-party, vendor, or supply chain relationships. Every investigation we undertake follows a clear, documented methodology designed to protect the integrity of the process and the weight of its conclusions.
-                    </p>
-                    <p>
-                    <strong>In practice:</strong> A multinational organization identified irregularities in procurement activity across two operating regions. ParametricGC was instructed to conduct an independent investigation, which involved reviewing transactional records spanning three years, interviewing staff across multiple jurisdictions, and producing a findings report that was subsequently used to support both internal disciplinary proceedings and a voluntary regulatory disclosure.
-                    </p>
-                  </div>
-                </article>
-              </AnimatedSection>
-            </div>
+              </div>
+            </AnimatedSection>
           </div>
         </section>
 
-        <section className="section-padding bg-navy pt-24 text-white lg:pt-32">
-          <div className="mx-auto max-w-content">
+        <section className="bg-[#250238] px-[var(--side-padding)] py-20 text-white lg:py-28">
+          <div className="mx-auto max-w-[1459px]">
             <AnimatedSection>
-              <div className="mb-12 border-b border-white/20 pb-4">
-                <p className="small-title text-white/70">Our Focus Areas</p>
+              <div className="mb-12 flex items-end justify-between border-b border-white/20 pb-6">
+                <div>
+                  <p className="small-title mb-3 text-[#FF9933]">Areas of expertise</p>
+                  <h2 className="max-w-[16ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">Our governance work</h2>
+                </div>
               </div>
             </AnimatedSection>
 
-            <div className="grid gap-8 lg:grid-cols-2">
-              {investigationFocusAreas.map((area, index) => (
-                <AnimatedSection key={area.title} delay={index * 0.08}>
-                  <div className="border-t border-white/20 pt-6">
-                    <h3 className="mb-3 text-2xl font-light leading-tight text-white">{area.title}</h3>
-                    <p className="max-w-[42rem] text-base leading-relaxed text-white/80">{area.text}</p>
-                  </div>
+            <div className="grid gap-px overflow-hidden border border-white/15 bg-white/15 sm:grid-cols-2 lg:grid-cols-5">
+              {governanceAreas.map((area, index) => (
+                <AnimatedSection key={area.title} delay={index * 0.07} className="h-full">
+                  <article className="group flex h-full min-h-[300px] flex-col justify-between bg-[#250238] p-6 transition-all duration-500 hover:-translate-y-2 hover:bg-[#3c1451] lg:min-h-[350px]">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#FF9933]/70 text-sm text-[#FF9933] transition-colors duration-300 group-hover:bg-[#FF9933] group-hover:text-[#250238]">
+                      {String(index + 1).padStart(2, '0')}
+                    </span>
+                    <div>
+                      <h3 className="mb-4 text-[clamp(1.25rem,1.5vw,1.75rem)] leading-[1.12] tracking-[-0.03em]">{area.title}</h3>
+                      <p className="text-white/75" style={{ fontSize: '16px', lineHeight: '1.55' }}>{area.text}</p>
+                    </div>
+                  </article>
                 </AnimatedSection>
               ))}
             </div>
           </div>
         </section>
 
-        <section className="section-padding bg-white text-navy">
-          <div className="mx-auto max-w-content">
+        <section className="overflow-hidden bg-[#fff7e6] px-[var(--side-padding)] py-20 text-navy lg:py-28">
+          <div className="mx-auto max-w-[1459px]">
             <AnimatedSection>
-              <div className="border-t border-navy/20 pt-8">
-                <Link href="/contact" className="button-primary border-navy bg-navy text-white hover:border-navy">
-                  Get in touch
-                  <span className="inline-block h-2 w-2 rotate-45 border-r border-t border-current" />
-                </Link>
+              <div className="mb-14 grid items-end gap-6 lg:grid-cols-[1fr_0.75fr]">
+                <div>
+                  <p className="small-title mb-4 text-navy/60">Our approach</p>
+                  <h2 className="max-w-[14ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">From assessment to stronger governance</h2>
+                </div>
+                <p className="max-w-[38rem] lg:justify-self-end">
+                  We work alongside leadership teams, boards and compliance functions to ensure governance frameworks are grounded in the realities of the organisations they are designed to serve.
+                </p>
+              </div>
+            </AnimatedSection>
+
+            <div className="grid border-y border-navy/20 sm:grid-cols-2 lg:grid-cols-4">
+              {governanceApproach.map((item, index) => (
+                <AnimatedSection key={item.step} delay={index * 0.08} className="h-full">
+                  <article className="group h-full border-b border-navy/15 px-0 py-8 transition-all duration-300 hover:px-5 sm:border-r sm:border-navy/15 sm:px-6 lg:border-b-0 lg:first:pl-0">
+                    <p className="mb-12 text-sm font-medium tracking-[0.18em] text-navy/45">{item.step}</p>
+                    <h3 className="mb-4 text-[clamp(1.5rem,2vw,2.25rem)] leading-none tracking-[-0.03em]">{item.title}</h3>
+                    <p style={{ fontSize: '16px', lineHeight: '1.55' }}>{item.text}</p>
+                  </article>
+                </AnimatedSection>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-white px-[var(--side-padding)] py-20 text-navy lg:py-28">
+          <div className="mx-auto grid max-w-[1459px] items-stretch gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+            <AnimatedSection>
+              <div className="relative min-h-[420px] overflow-hidden lg:min-h-[560px]">
+                <Image src="/govern1.jpeg" alt="Governance framework in practice" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover transition-transform duration-700 hover:scale-[1.03]" />
+              </div>
+            </AnimatedSection>
+            <AnimatedSection delay={0.12} className="flex">
+              <div className="flex flex-col justify-between bg-[#250238] p-8 text-white sm:p-12 lg:p-16">
+                <div>
+                  <p className="small-title mb-6 text-[#FF9933]">In practice</p>
+                  <h2 className="max-w-[16ch] text-[clamp(2.25rem,3.5vw,4rem)] leading-[1.05] tracking-[-0.04em]">Strengthening anti-fraud and corruption governance</h2>
+                  <div className="mt-8 space-y-5 max-w-[43rem] text-white/80">
+                    <p>Following a regulatory review that identified significant weaknesses in an international development agency&apos;s anti-fraud and corruption controls, ParametricGC was engaged to redesign its compliance framework.</p>
+                    <p>The engagement involved a comprehensive policy review, development of a new whistleblowing procedure, training across four country offices and establishment of a monitoring framework for sustained improvement.</p>
+                  </div>
+                </div>
               </div>
             </AnimatedSection>
           </div>
+        </section>
+
+        <section className="bg-[#250238] px-[var(--side-padding)] py-20 text-white lg:py-24">
+          <AnimatedSection>
+            <div className="mx-auto flex max-w-[1459px] flex-col items-start justify-between gap-10 border-t border-white/20 pt-10 lg:flex-row lg:items-end">
+              <div>
+                <p className="small-title mb-5 text-[#FF9933]">Strengthen your governance framework</p>
+                <h2 className="max-w-[18ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">Ensure your structures, controls and practices work as intended.</h2>
+              </div>
+              <Link href="/contact" className="button-primary shrink-0 border-[#FF9933] text-[#FF9933]">
+                Speak to our team
+                <span className="inline-block h-2 w-2 rotate-45 border-r border-t border-current" />
+              </Link>
+            </div>
+          </AnimatedSection>
+        </section>
+      </>
+    )
+  }
+
+  if (slug === 'regulatory-and-compliance') {
+    return (
+      <>
+        <section className="article-hero relative -mt-[6rem] flex min-h-[620px] items-end overflow-hidden bg-navy pt-[6rem] lg:-mt-[8rem] lg:min-h-[680px] lg:pt-[8rem]">
+          <Image src="/invistage.jpeg" alt="Independent investigations" fill priority sizes="100vw" className="object-cover object-center" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#180721]/95 via-[#180721]/65 to-[#180721]/10" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#180721]/75 via-transparent to-transparent" />
+          <div className="relative z-10 mx-auto w-full max-w-content pb-16 lg:pb-20">
+            <AnimatedSection>
+              <p className="small-title mb-5 text-[#FF9933]">Parametric GC capabilities</p>
+              <h1 className="max-w-[12ch] text-sand" style={{ fontSize: 'clamp(3.5rem,7vw,7.5rem)', lineHeight: '0.92', letterSpacing: '-0.055em' }}>Investigation</h1>
+              <p className="mt-7 max-w-[46rem] text-sand/90" style={{ fontSize: 'clamp(1.25rem,2vw,1.75rem)', lineHeight: '1.35' }}>
+                Independent advice for complex organisational decisions.
+              </p>
+            </AnimatedSection>
+          </div>
+        </section>
+
+        <section className="bg-white px-[var(--side-padding)] py-20 text-navy lg:py-28">
+          <div className="mx-auto max-w-[1459px]">
+            <AnimatedSection>
+              <div className="grid items-start gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
+                <p className="small-title text-navy/60">Facts established with integrity</p>
+                <div className="max-w-[48rem] space-y-6">
+                  <p className="text-[clamp(1.35rem,2vw,2rem)] leading-[1.35] tracking-[-0.02em]">
+                    Complex organisational decisions require a clear understanding of the facts and the context in which concerns arise.
+                  </p>
+                  <p>
+                    Parametric Global Consulting conducts independent investigations that establish facts through evidence rather than assumption. We help boards, senior leaders and organisations respond credibly to allegations involving fraud, misconduct, corruption and sensitive workplace or regulatory concerns.
+                  </p>
+                  <p>
+                    Drawing on investigative insight, regulatory understanding and commercial judgement, we combine forensic analysis with careful engagement to deliver findings that withstand internal, legal and regulatory examination.
+                  </p>
+                </div>
+              </div>
+            </AnimatedSection>
+          </div>
+        </section>
+
+        <section className="bg-[#250238] px-[var(--side-padding)] py-20 text-white lg:py-28">
+          <div className="mx-auto max-w-[1459px]">
+            <AnimatedSection>
+              <div className="mb-12 flex items-end justify-between border-b border-white/20 pb-6">
+                <div>
+                  <p className="small-title mb-3 text-[#FF9933]">Areas of investigation expertise</p>
+                  <h2 className="max-w-[16ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">Independent investigations for sensitive matters</h2>
+                </div>
+              </div>
+            </AnimatedSection>
+
+            <div className="grid gap-px overflow-hidden border border-white/15 bg-white/15 sm:grid-cols-2 lg:grid-cols-5">
+              {investigationAreas.map((area, index) => (
+                <AnimatedSection key={area.title} delay={index * 0.07} className="h-full">
+                  <article className="group flex h-full min-h-[300px] flex-col justify-between bg-[#250238] p-6 transition-all duration-500 hover:-translate-y-2 hover:bg-[#3c1451] lg:min-h-[350px]">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#FF9933]/70 text-sm text-[#FF9933] transition-colors duration-300 group-hover:bg-[#FF9933] group-hover:text-[#250238]">
+                      {String(index + 1).padStart(2, '0')}
+                    </span>
+                    <div>
+                      <h3 className="mb-4 text-[clamp(1.25rem,1.5vw,1.75rem)] leading-[1.12] tracking-[-0.03em]">{area.title}</h3>
+                      <p className="text-white/75" style={{ fontSize: '16px', lineHeight: '1.55' }}>{area.text}</p>
+                    </div>
+                  </article>
+                </AnimatedSection>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="overflow-hidden bg-[#fff7e6] px-[var(--side-padding)] py-20 text-navy lg:py-28">
+          <div className="mx-auto max-w-[1459px]">
+            <AnimatedSection>
+              <div className="mb-14 grid items-end gap-6 lg:grid-cols-[1fr_0.75fr]">
+                <div>
+                  <p className="small-title mb-4 text-navy/60">Our approach</p>
+                  <h2 className="max-w-[14ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">From complexity to informed action</h2>
+                </div>
+                <p className="max-w-[38rem] lg:justify-self-end">
+                  Our process protects evidence, maintains independence and gives decision-makers a clear basis for responding to allegations and organisational risks.
+                </p>
+              </div>
+            </AnimatedSection>
+
+            <div className="grid border-y border-navy/20 sm:grid-cols-2 lg:grid-cols-4">
+              {investigationApproach.map((item, index) => (
+                <AnimatedSection key={item.step} delay={index * 0.08} className="h-full">
+                  <article className="group h-full border-b border-navy/15 px-0 py-8 transition-all duration-300 hover:px-5 sm:border-r sm:border-navy/15 sm:px-6 lg:border-b-0 lg:first:pl-0">
+                    <p className="mb-12 text-sm font-medium tracking-[0.18em] text-navy/45">{item.step}</p>
+                    <h3 className="mb-4 text-[clamp(1.5rem,2vw,2.25rem)] leading-none tracking-[-0.03em]">{item.title}</h3>
+                    <p style={{ fontSize: '16px', lineHeight: '1.55' }}>{item.text}</p>
+                  </article>
+                </AnimatedSection>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-white px-[var(--side-padding)] py-20 text-navy lg:py-28">
+          <div className="mx-auto grid max-w-[1459px] items-stretch gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+            <AnimatedSection>
+              <div className="relative min-h-[420px] overflow-hidden lg:min-h-[560px]">
+                <Image src="/invistage.jpeg" alt="Independent investigation in practice" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover transition-transform duration-700 hover:scale-[1.03]" />
+              </div>
+            </AnimatedSection>
+            <AnimatedSection delay={0.12} className="flex">
+              <div className="flex flex-col justify-between bg-[#250238] p-8 text-white sm:p-12 lg:p-16">
+                <div>
+                  <p className="small-title mb-6 text-[#FF9933]">In practice</p>
+                  <h2 className="max-w-[16ch] text-[clamp(2.25rem,3.5vw,4rem)] leading-[1.05] tracking-[-0.04em]">Independent findings for consequential decisions</h2>
+                  <div className="mt-8 space-y-5 max-w-[43rem] text-white/80">
+                    <p>A multinational organisation identified irregularities across procurement activity in two operating regions and engaged ParametricGC to establish the facts.</p>
+                    <p>The resulting investigation combined documentary and transactional review, interviews across multiple jurisdictions and carefully documented findings to support internal action and potential regulatory disclosure.</p>
+                  </div>
+                </div>
+              </div>
+            </AnimatedSection>
+          </div>
+        </section>
+
+        <section className="bg-[#250238] px-[var(--side-padding)] py-20 text-white lg:py-24">
+          <AnimatedSection>
+            <div className="mx-auto flex max-w-[1459px] flex-col items-start justify-between gap-10 border-t border-white/20 pt-10 lg:flex-row lg:items-end">
+              <div>
+                <p className="small-title mb-5 text-[#FF9933]">Navigate complex organisational decisions</p>
+                <h2 className="max-w-[18ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">Understanding what happened is the first step. Deciding what happens next is just as important.</h2>
+              </div>
+              <Link href="/contact" className="button-primary shrink-0 border-[#FF9933] text-[#FF9933]">
+                Speak to our team
+                <span className="inline-block h-2 w-2 rotate-45 border-r border-t border-current" />
+              </Link>
+            </div>
+          </AnimatedSection>
+        </section>
+      </>
+    )
+  }
+
+  if (slug === 'dispute-resolution') {
+    return (
+      <>
+        <section className="article-hero relative -mt-[6rem] flex min-h-[620px] items-end overflow-hidden bg-navy pt-[6rem] lg:-mt-[8rem] lg:min-h-[680px] lg:pt-[8rem]">
+          <Image
+            src="/traning.jpeg"
+            alt="Parametric training"
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#180721]/95 via-[#180721]/65 to-[#180721]/15" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#180721]/70 via-transparent to-transparent" />
+          <div className="relative z-10 mx-auto w-full max-w-content pb-16 lg:pb-20">
+            <AnimatedSection>
+              <p className="small-title mb-5 text-[#FF9933]">Parametric GC capabilities</p>
+              <h1 className="max-w-[13ch] text-sand" style={{ fontSize: 'clamp(3.5rem,7vw,7.5rem)', lineHeight: '0.92', letterSpacing: '-0.055em' }}>Training</h1>
+              <p className="mt-7 max-w-[45rem] text-sand/90" style={{ fontSize: 'clamp(1.25rem,2vw,1.75rem)', lineHeight: '1.35' }}>
+                Building the capabilities to manage risk and strengthen accountability.
+              </p>
+            </AnimatedSection>
+          </div>
+        </section>
+
+        <section className="bg-white px-[var(--side-padding)] py-20 text-navy lg:py-28">
+          <div className="mx-auto max-w-[1459px]">
+            <AnimatedSection>
+              <div className="grid items-start gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
+                <p className="small-title text-navy/60">Training that turns knowledge into capability</p>
+                <div className="max-w-[48rem] space-y-6">
+                  <p className="text-[clamp(1.35rem,2vw,2rem)] leading-[1.35] tracking-[-0.02em]">
+                    Effective governance and compliance depend not only on the frameworks organisations establish, but also on the knowledge and capabilities of the people responsible for putting them into practice.
+                  </p>
+                  <p>
+                    Parametric Global Consulting designs and delivers practical training programmes that equip organisations and their people with the skills, knowledge and judgement needed to manage complex risks, conduct effective investigations and strengthen compliance and governance functions.
+                  </p>
+                  <p>
+                    Drawing on experience across law, investigations, forensic accounting, compliance and regulatory environments, we translate specialist knowledge into relevant, practical learning that reflects the challenges organisations face.
+                  </p>
+                </div>
+              </div>
+            </AnimatedSection>
+          </div>
+        </section>
+
+        <section className="bg-[#250238] px-[var(--side-padding)] py-20 text-white lg:py-28">
+          <div className="mx-auto max-w-[1459px]">
+            <AnimatedSection>
+              <div className="mb-12 flex items-end justify-between border-b border-white/20 pb-6">
+                <div>
+                  <p className="small-title mb-3 text-[#FF9933]">Areas of expertise</p>
+                  <h2 className="max-w-[16ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">Training expertise built around real-world risk</h2>
+                </div>
+              </div>
+            </AnimatedSection>
+
+            <div className="grid gap-px overflow-hidden border border-white/15 bg-white/15 sm:grid-cols-2 lg:grid-cols-5">
+              {trainingAreas.map((area, index) => (
+                <AnimatedSection key={area.title} delay={index * 0.07} className="h-full">
+                  <article className="group flex h-full min-h-[300px] flex-col justify-between bg-[#250238] p-6 transition-all duration-500 hover:-translate-y-2 hover:bg-[#3c1451] lg:min-h-[350px]">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#FF9933]/70 text-sm text-[#FF9933] transition-colors duration-300 group-hover:bg-[#FF9933] group-hover:text-[#250238]">
+                      {String(index + 1).padStart(2, '0')}
+                    </span>
+                    <div>
+                      <h3 className="mb-4 text-[clamp(1.25rem,1.5vw,1.75rem)] leading-[1.12] tracking-[-0.03em]">{area.title}</h3>
+                      <p className="text-white/75" style={{ fontSize: '16px', lineHeight: '1.55' }}>{area.text}</p>
+                    </div>
+                  </article>
+                </AnimatedSection>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="overflow-hidden bg-[#fff7e6] px-[var(--side-padding)] py-20 text-navy lg:py-28">
+          <div className="mx-auto max-w-[1459px]">
+            <AnimatedSection>
+              <div className="mb-14 grid items-end gap-6 lg:grid-cols-[1fr_0.75fr]">
+                <div>
+                  <p className="small-title mb-4 text-navy/60">Our approach</p>
+                  <h2 className="max-w-[14ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">From knowledge to capability</h2>
+                </div>
+                <p className="max-w-[38rem] lg:justify-self-end">
+                  We believe effective training should go beyond transferring knowledge. It should help participants understand how to apply what they learn within the realities of their roles and organisations.
+                </p>
+              </div>
+            </AnimatedSection>
+
+            <div className="grid border-y border-navy/20 sm:grid-cols-2 lg:grid-cols-4">
+              {trainingApproach.map((item, index) => (
+                <AnimatedSection key={item.step} delay={index * 0.08} className="h-full">
+                  <article className="group h-full border-b border-navy/15 px-0 py-8 transition-all duration-300 hover:px-5 sm:border-r sm:border-navy/15 sm:px-6 lg:border-b-0 lg:first:pl-0">
+                    <p className="mb-12 text-sm font-medium tracking-[0.18em] text-navy/45">{item.step}</p>
+                    <h3 className="mb-4 text-[clamp(1.5rem,2vw,2.25rem)] leading-none tracking-[-0.03em]">{item.title}</h3>
+                    <p style={{ fontSize: '16px', lineHeight: '1.55' }}>{item.text}</p>
+                  </article>
+                </AnimatedSection>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-white px-[var(--side-padding)] py-20 text-navy lg:py-28">
+          <div className="mx-auto grid max-w-[1459px] items-stretch gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+            <AnimatedSection>
+              <div className="relative min-h-[420px] overflow-hidden lg:min-h-[560px]">
+                <Image src="/traning.jpeg" alt="Training programme in practice" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover transition-transform duration-700 hover:scale-[1.03]" />
+              </div>
+            </AnimatedSection>
+            <AnimatedSection delay={0.12} className="flex">
+              <div className="flex flex-col justify-between bg-[#250238] p-8 text-white sm:p-12 lg:p-16">
+                <div>
+                  <p className="small-title mb-6 text-[#FF9933]">In practice</p>
+                  <h2 className="max-w-[15ch] text-[clamp(2.25rem,3.5vw,4rem)] leading-[1.05] tracking-[-0.04em]">Building investigative and compliance capabilities across organisations</h2>
+                  <div className="mt-8 space-y-5 max-w-[43rem] text-white/80">
+                    <p>Parametric GC designs and delivers tailored training programmes to help organisations strengthen the knowledge and practical capabilities of their teams across investigative, compliance and governance functions.</p>
+                    <p>Each programme is adapted to the professional audience and operating environment, combining relevant subject matter with practical exercises and scenarios that reflect the challenges participants encounter in their work.</p>
+                  </div>
+                </div>
+              </div>
+            </AnimatedSection>
+          </div>
+        </section>
+
+        <section className="bg-[#250238] px-[var(--side-padding)] py-20 text-white lg:py-24">
+          <AnimatedSection>
+            <div className="mx-auto flex max-w-[1459px] flex-col items-start justify-between gap-10 border-t border-white/20 pt-10 lg:flex-row lg:items-end">
+              <div>
+                <p className="small-title mb-5 text-[#FF9933]">Strengthen your organisation&apos;s capabilities</p>
+                <h2 className="max-w-[18ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">Develop the skills to manage risk and promote accountability.</h2>
+              </div>
+              <Link href="/contact" className="button-primary shrink-0 border-[#FF9933] text-[#FF9933]">
+                Speak to our team
+                <span className="inline-block h-2 w-2 rotate-45 border-r border-t border-current" />
+              </Link>
+            </div>
+          </AnimatedSection>
         </section>
       </>
     )
