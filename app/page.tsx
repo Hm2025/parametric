@@ -127,7 +127,7 @@ export default function Home() {
                   <Link href={`/expertise/${item.slug}`} className="group relative flex h-[360px] flex-col overflow-hidden bg-[#4A0B68] transition-all duration-500 ease-out hover:-translate-y-2 hover:shadow-[0_22px_45px_rgba(0,0,0,0.22)]" style={{ width: '100%' }}>
                     <div className="absolute inset-0 bg-gradient-to-t from-[#250238]/25 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
                     <div className="relative h-[200px] overflow-hidden bg-[#e6e0e8]">
-                      <Image src={item.slug === 'special-situations-advisory' ? '/govern1.jpeg' : item.slug === 'dispute-resolution' ? '/images/intell.png' : item.slug === 'regulatory-and-compliance' ? '/invistage.jpeg' : item.slug === 'forensic-investigations-and-intelligence' ? '/images/advisory.png' : '/images/bg1.avif'} alt="" fill className="object-cover opacity-90 transition duration-700 ease-out group-hover:scale-110" />
+                      <Image src={item.slug === 'special-situations-advisory' ? '/govern1.jpeg' : item.slug === 'dispute-resolution' ? '/images/intell.png' : item.slug === 'regulatory-and-compliance' ? '/invistage.jpeg' : item.slug === 'forensic-investigations-and-intelligence' ? '/advisory.jpeg' : '/images/bg1.avif'} alt="" fill className="object-cover opacity-90 transition duration-700 ease-out group-hover:scale-110" />
                     </div>
 
                     <div className="relative flex flex-1 flex-col justify-start bg-[#3F075E] px-5 pb-6 pt-8 text-white transition-all duration-300 group-hover:bg-[#4A0B68] sm:px-6 sm:pb-7 sm:pt-9">

@@ -72,7 +72,7 @@ export default function Header() {
       slug: 'forensic-investigations-and-intelligence',
       title: 'Advisory',
       description: 'Strategic advice for complex criminal, regulatory, financial, and reputational issues.',
-      image: '/images/advisory.png',
+      image: '/advisory.jpeg',
     },
     {
       slug: 'dispute-resolution',
