@@ -13,19 +13,19 @@ const imgValuesPortrait = '/Group 2.png'
 const values = [
   {
     title: 'We protect our objectivity as a condition of engagement.',
-    description: 'No finding we produce and no recommendation we make is shaped by the outcome a client hopes for. Our value to the organisations we serve depends entirely on their ability to trust that our conclusions were reached without influence, and we structure every engagement to ensure that trust is warranted.',
+    description: 'No finding we produce and no recommendation we make is shaped by the outcome a client hopes for. Our value to the organizations we serve depends on their ability to trust that our conclusions are reached independently and without influence. We structure every engagement to ensure that this trust is warranted.',
   },
   {
-    title: 'We hold our work to the standard of the people who will scrutinise it.',
-    description: 'Every investigation report, governance recommendation, and piece of strategic counsel we deliver is written and tested against the expectation that it will be read by a regulator, a board, a legal adviser, or the public. That standard governs how we gather evidence, how we analyse it, and how we present our conclusions.',
+    title: 'We hold our work to the standard of those who will scrutinize it.',
+    description: 'Every investigation report, governance recommendation, and piece of strategic counsel we deliver is developed with the expectation that it may be examined by a regulator, a board, a legal adviser, or the public. This standard governs how we gather evidence, analyze information, and present our conclusions.',
   },
   {
     title: 'We treat sensitivity as a professional discipline, not a courtesy.',
-    description: 'The matters our clients bring to us carry reputational, legal, and personal consequences for the individuals and organisations involved. Our handling of every communication, every document, and every finding reflects that reality at every stage of the engagement.',
+    description: 'The matters our clients bring to us carry reputational, legal, and personal consequences for the individuals and organizations involved. Our handling of every communication, document, and finding reflects the seriousness of those consequences at every stage of an engagement.',
   },
   {
     title: 'We deliver advice people can act on.',
-    description: 'Complexity is the starting condition of every engagement we accept. Our obligation is to reduce that complexity to a set of conclusions and recommendations that leadership can understand, defend, and implement. Advice that is technically sound but practically unusable has not met the standard.',
+    description: 'Complexity is often the starting point of the challenges we are engaged to address. Our responsibility is to bring clarity to that complexity through conclusions and recommendations that leadership can understand, defend, and implement. Advice that is technically sound but practically unusable has not met our standard.',
   },
 ]
 
@@ -39,8 +39,8 @@ export default function AboutPage() {
         <div className="relative z-10 mx-auto flex min-h-[544px] max-w-content items-center justify-center px-2 pb-12 text-center lg:min-h-[671px] lg:px-0 lg:pb-20">
           <AnimatedSection delay={1.8}>
             <h1 className="max-w-[14ch] text-[clamp(2.25rem,4.17vw,5rem)] font-light leading-[1.1] tracking-[0.005em] text-white sm:max-w-none" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-              <span className="block">Helping clients navigate an</span>
-              <span className="block">increasingly complex world</span>
+              <span className="block">Helping organizations navigate</span>
+              <span className="block">sensitive, complex decisions with confidence.</span>
             </h1>
           </AnimatedSection>
         </div>
@@ -68,7 +68,7 @@ export default function AboutPage() {
                       Our Mission
                     </h3>
                     <p className="max-w-[29rem] text-[clamp(1.05rem,1.1vw,1.25rem)] leading-[1.45] tracking-[0.01em] text-[#250238]/90">
-                      We help organizations move from uncertainty to informed action through investigation, intelligence, governance, and strategic advisory that establishes credible facts and supports decisions capable of withstanding scrutiny from every direction.
+                      We help organizations move from uncertainty to informed action through independent investigations, governance, strategic advisory, and specialist training. We establish credible facts, strengthen organizational accountability, and equip decision-makers with the insight and capabilities to make sound decisions that withstand scrutiny.
                     </p>
                   </div>
 
@@ -77,7 +77,7 @@ export default function AboutPage() {
                       Our Vision
                     </h3>
                     <p className="max-w-[29rem] text-[clamp(1.05rem,1.1vw,1.25rem)] leading-[1.45] tracking-[0.01em] text-[#250238]/90">
-                      To be the firm that organizations and their advisers engage first when judgment is being tested, recognized across sectors and jurisdictions for the independence of our findings, the rigor of our process, and the clarity of our counsel.
+                      To become a trusted, globally recognized specialist firm that general counsel, organizations, and their advisers turn to when judgment is being tested, distinguished by our independence, senior-led expertise, capacity for complex assignments, and clarity of counsel.
                     </p>
                   </div>
                 </div>
@@ -100,10 +100,16 @@ export default function AboutPage() {
             <div className="grid items-start gap-8 lg:grid-cols-2 lg:items-center lg:gap-12">
               <div className="space-y-5 text-[clamp(1rem,1.1vw,1.25rem)] leading-[1.45] tracking-[0.01em] text-white/95">
                 <p className="m-0">
-                  <strong className="font-semibold">ParametricGC</strong> was founded on the premise that organizations facing their most consequential moments deserve advisory and investigative support that is genuinely independent, commercially aware, and held to a standard that does not bend under pressure. The firm was established by Lloydette Bai-Marrow, whose career spanning corporate investigations, compliance strategy, and regulatory engagement across multiple sectors and jurisdictions gave her a clear view of what organizations needed from their advisers and where the existing market fell short.
+                  <strong className="font-semibold">Parametric GC</strong> was founded on a clear belief: organizations facing consequential challenges deserve independent, commercially aware advice and investigative support grounded in sound judgement and professional integrity.
                 </p>
                 <p className="m-0">
-                  The firm is deliberately structured to remain close to the work. Every engagement is led by senior professionals who are directly involved from instruction through to deliverable, which means the experience and judgment a client is promised at the outset is the experience and judgment they receive throughout. This structure is a choice, and it is one the firm has protected as it has grown, because the quality of investigative and advisory work depends on the people doing it, not the brand sitting above them.
+                  Founded by Lloydette Bai-Marrow, Parametric GC emerged from her experience across corporate investigations, compliance strategy, and regulatory engagement in multiple sectors and jurisdictions. This experience provided a clear understanding of the demands organizations face when navigating sensitive issues and the need for advisers who combine technical expertise with independence, commercial awareness, and practical judgment.
+                </p>
+                <p className="m-0">
+                  As the firm has grown, it has deliberately maintained a senior-led approach to its work. Experienced professionals remain directly involved throughout each engagement, from initial instruction to final delivery. This ensures that the judgement, expertise, and attention clients expect are present at every stage.
+                </p>
+                <p className="m-0">
+                  It is a deliberate choice that reflects a fundamental belief: the quality of the work depends on the experience and judgment of the people delivering it. That principle continues to shape how ParametricGC works, grows, and serves its clients.
                 </p>
               </div>
 
@@ -138,10 +144,10 @@ export default function AboutPage() {
                 </h3>
                 <div className="space-y-6 text-[clamp(1rem,1.05vw,1.25rem)] leading-[1.45] tracking-[0.02em] lg:max-w-[689px] lg:text-[20px]">
                   <p className="m-0">
-                    ParametricGC holds certified Women&apos;s Business Enterprise status, a designation that is independently verified and recognized by procurement and supplier diversity programs across the public sector, international development agencies, and multinational corporations.
+                    Parametric GC holds Certified Women&apos;s Business Enterprise status, an independently verified designation recognised by procurement and supplier diversity programmes across the public sector, international development agencies and multinational corporations.
                   </p>
                   <p className="m-0">
-                    For organizations with supplier diversity commitments or procurement frameworks that prioritize certified businesses, this means ParametricGC can be engaged through those channels without additional qualification steps. The certification reflects how the firm was founded and how it continues to operate, and it provides a practical advantage for clients whose procurement processes require or favor certified suppliers.
+                    For organisations with supplier diversity commitments or procurement frameworks that prioritise certified businesses, this certification can support Parametric Global Consulting&apos;s eligibility and consideration as a supplier within these programmes. It reflects the firm&apos;s founding and continued operations as a women-owned business, while providing an added advantage when engaging with organisations that recognise certified women-owned enterprises.
                   </p>
                 </div>
               </div>
@@ -166,7 +172,7 @@ export default function AboutPage() {
               {values.map((value, index) => (
                 <AnimatedSection key={value.title} delay={index * 0.06}>
                   <div className="grid gap-3 sm:gap-5 lg:grid-cols-[0.78fr_1.22fr] lg:gap-8">
-                    <h3 className="m-0 max-w-[16ch] text-[clamp(1.5rem,1.7vw,2rem)] font-normal leading-[1.12] text-[#160c0c]" style={{ fontFamily: 'var(--font-effra), sans-serif' }}>
+                    <h3 className="m-0 max-w-[18ch] text-[clamp(1.25rem,1.35vw,1.375rem)] font-bold leading-[1.18] text-[#160c0c]" style={{ fontFamily: 'var(--font-effra), sans-serif' }}>
                       {value.title}
                     </h3>
                     <p className="m-0 text-[clamp(1rem,1.05vw,1.25rem)] leading-[1.2] tracking-[0.01em] text-[#160c0c]" style={{ fontFamily: 'Montserrat, sans-serif', fontWeight: 300 }}>

@@ -191,6 +191,32 @@ p, li, a, span {
     animation-delay: var(--item-delay, 0s);
   }
 
+  .approach-copy {
+    position: relative;
+    transform-origin: left center;
+  }
+
+  .approach-copy::after {
+    content: '';
+    display: block;
+    width: 72px;
+    height: 4px;
+    margin-top: 28px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 700ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .animated-section.is-visible .approach-copy::after {
+    transform: scaleX(1);
+  }
+
+  .approach-copy:hover {
+    transform: translateY(-6px) translateX(4px);
+    text-shadow: 0 12px 30px rgba(36, 2, 55, 0.12);
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .animated-section [data-motion-item] {
       animation: none;
@@ -325,4 +351,9 @@ p, li, a, span {
   73% { translate: 0 0; rotate: 0.8deg; scale: 1.035; }
   88% { translate: 0 0; rotate: -0.3deg; scale: 1.02; }
   100% { translate: 0 0; rotate: 0deg; scale: 1.02; }
+}
+
+@keyframes approach-fade {
+  0% { opacity: 0; transform: translateY(12px); }
+  100% { opacity: 1; transform: translateY(0); }
 }

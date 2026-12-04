@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { services, legalPages } from '@/lib/data'
+import { legalPages } from '@/lib/data'
 
 export default function Footer() {
   return (
@@ -22,11 +22,10 @@ export default function Footer() {
           <div>
             <h4 className="small-title footer-brand-text mb-5">Our Services</h4>
             <ul className="flex flex-col gap-4 text-sm uppercase tracking-wider font-semibold">
-              {services.filter((s) => !['reputation-management-and-crisis-response', 'fintech-and-digital-assets-advisory', 'civil-fraud', 'private-client-advisory'].includes(s.slug)).map((s, index) => (
-                <li key={s.slug}>
-                  <Link href={`/expertise/${s.slug}`} className="footer-brand-text hover:text-[#250238] transition-colors">{index === 0 ? 'Investigations' : index === 1 ? 'Intelligence' : index === 2 ? 'Governance' : index === 3 ? 'Strategic Advisory' : s.title}</Link>
-                </li>
-              ))}
+              <li><Link href="/expertise/regulatory-and-compliance" className="footer-brand-text hover:text-[#250238] transition-colors">Investigation</Link></li>
+              <li><Link href="/expertise/special-situations-advisory" className="footer-brand-text hover:text-[#250238] transition-colors">Governance</Link></li>
+              <li><Link href="/expertise/forensic-investigations-and-intelligence" className="footer-brand-text hover:text-[#250238] transition-colors">Advisory</Link></li>
+              <li><Link href="/expertise/dispute-resolution" className="footer-brand-text hover:text-[#250238] transition-colors">Training</Link></li>
             </ul>
           </div>
 

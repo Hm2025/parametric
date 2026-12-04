@@ -59,25 +59,25 @@ export default function Header() {
     {
       slug: 'regulatory-and-compliance',
       title: 'Investigation',
-      description: 'Senior practitioners test the allegation and follow the facts wherever they lead.',
+      description: 'Independent investigations into fraud, misconduct, corruption, and sensitive organizational issues.',
       image: '/images/gov.png',
     },
     {
       slug: 'special-situations-advisory',
       title: 'Governance',
-      description: 'Review controls, policies, and procedures against current law.',
+      description: 'Strengthening governance frameworks and controls to prevent misconduct.',
       image: '/images/invist.png',
     },
     {
       slug: 'forensic-investigations-and-intelligence',
       title: 'Advisory',
-      description: 'Advising organizations through criminal and regulatory investigations.',
+      description: 'Strategic advice for complex criminal, regulatory, financial, and reputational issues.',
       image: '/images/advisory.png',
     },
     {
       slug: 'dispute-resolution',
       title: 'Training',
-      description: 'Focused, practical programmes for compliance professionals.',
+      description: 'Practical training to strengthen investigation, compliance, and governance capability.',
       image: '/images/intell.png',
     },
   ]
@@ -177,7 +177,7 @@ export default function Header() {
                               <h3 className="text-[28px] leading-[1.05] tracking-[-0.05em] text-white" style={{ fontFamily: 'var(--font-effra), sans-serif', fontWeight: 300 }}>
                                 {service.title}
                               </h3>
-                              <p className="mt-2 max-w-[20ch] text-sm leading-relaxed text-white/70">
+                              <p className="mt-2 max-w-[28ch] text-sm leading-relaxed text-white/70">
                                 {service.description}
                               </p>
                             </div>
