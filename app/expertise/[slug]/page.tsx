@@ -113,6 +113,36 @@ const investigationApproach = [
   { step: '04', title: 'Resolve', text: 'Deliver clear, evidence-led findings and practical options for disciplinary, regulatory or remedial action.' },
 ]
 
+const advisoryAreas = [
+  {
+    title: 'Regulatory and Institutional Engagement',
+    text: 'Advising on interactions with regulators, oversight bodies and institutions, particularly in sensitive or high-scrutiny situations.',
+  },
+  {
+    title: 'Crisis and Incident Response',
+    text: 'Supporting leadership teams in assessing complex situations, determining appropriate responses and managing organisational implications.',
+  },
+  {
+    title: 'Stakeholder Management',
+    text: 'Advising on the interests, expectations and concerns of key stakeholders and how they should inform organisational decisions.',
+  },
+  {
+    title: 'Reputational Risk and Response',
+    text: 'Helping organisations understand reputational exposure and develop considered responses that protect stakeholder confidence.',
+  },
+  {
+    title: 'Governance and Leadership Advisory',
+    text: 'Supporting boards and senior executives through sensitive decisions involving accountability, oversight and institutional credibility.',
+  },
+]
+
+const advisoryApproach = [
+  { step: '01', title: 'Understand', text: 'Establish the circumstances, context and implications of the challenge.' },
+  { step: '02', title: 'Evaluate', text: 'Assess options, risks, stakeholder interests and potential consequences.' },
+  { step: '03', title: 'Advise', text: "Develop a considered course of action aligned with the organisation's circumstances and interests." },
+  { step: '04', title: 'Navigate', text: 'Support decision-makers through implementation, engagement and evolving developments.' },
+]
+
 const servicePageContent = {
   'dispute-resolution': {
     title: 'Training',
@@ -135,8 +165,8 @@ const servicePageContent = {
     ],
   },
   'forensic-investigations-and-intelligence': {
-    title: 'Strategic Advisory',
-    image: '/images/Strategic-Consulting-Services-1.webp',
+    title: 'Advisory',
+    image: '/advisory.jpeg',
     paragraphs: [
       'The most consequential decisions an organization faces often sit beyond the boundaries of a single investigation or a single policy review, touching reputation, stakeholder confidence, regulatory relationships, and the long-term strategic direction of the business itself. Our strategic advisory practice supports leadership teams and boards through precisely those decisions, drawing on regulatory understanding, investigative insight, and commercial judgment to help our clients determine not only what has happened, but what should happen next and how to communicate that course of action to the audiences who need to hear it.',
       'In practice: A membership body facing public allegations of governance failure engaged ParametricGC to advise its board through the period between the allegations surfacing and the completion of the independent review. Our strategic counsel covered stakeholder communication, regulatory engagement, interim governance measures, and the sequencing of public disclosures, ensuring the organisation maintained credibility throughout a period of sustained scrutiny.',
@@ -413,6 +443,142 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
               <div>
                 <p className="small-title mb-5 text-[#FF9933]">Navigate complex organisational decisions</p>
                 <h2 className="max-w-[18ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">Understanding what happened is the first step. Deciding what happens next is just as important.</h2>
+              </div>
+              <Link href="/contact" className="button-primary shrink-0 border-[#FF9933] text-[#FF9933]">
+                Speak to our team
+                <span className="inline-block h-2 w-2 rotate-45 border-r border-t border-current" />
+              </Link>
+            </div>
+          </AnimatedSection>
+        </section>
+      </>
+    )
+  }
+
+  if (slug === 'forensic-investigations-and-intelligence') {
+    return (
+      <>
+        <section className="article-hero relative -mt-[6rem] flex min-h-[620px] items-end overflow-hidden bg-navy pt-[6rem] lg:-mt-[8rem] lg:min-h-[680px] lg:pt-[8rem]">
+          <Image src="/advisory.jpeg" alt="Independent strategic advisory" fill priority sizes="100vw" className="object-cover object-center" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#180721]/95 via-[#180721]/65 to-[#180721]/10" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#180721]/75 via-transparent to-transparent" />
+          <div className="relative z-10 mx-auto w-full max-w-content pb-16 lg:pb-20">
+            <AnimatedSection>
+              <p className="small-title mb-5 text-[#FF9933]">Parametric GC capabilities</p>
+              <h1 className="max-w-[12ch] text-sand" style={{ fontSize: 'clamp(3.5rem,7vw,7.5rem)', lineHeight: '0.92', letterSpacing: '-0.055em' }}>Advisory</h1>
+              <p className="mt-7 max-w-[46rem] text-sand/90" style={{ fontSize: 'clamp(1.25rem,2vw,1.75rem)', lineHeight: '1.35' }}>
+                Independent advice for complex organisational decisions.
+              </p>
+            </AnimatedSection>
+          </div>
+        </section>
+
+        <section className="bg-white px-[var(--side-padding)] py-20 text-navy lg:py-28">
+          <div className="mx-auto max-w-[1459px]">
+            <AnimatedSection>
+              <div className="grid items-start gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
+                <p className="small-title text-navy/60">Independent judgement at critical moments</p>
+                <div className="max-w-[48rem] space-y-6">
+                  <p className="text-[clamp(1.35rem,2vw,2rem)] leading-[1.35] tracking-[-0.02em]">
+                    The most consequential decisions organisations face often extend beyond a single investigation or policy review.
+                  </p>
+                  <p>
+                    Parametric Global Consulting provides independent strategic advice to leadership teams and boards navigating complex situations. Wider considerations can include reputation, stakeholder confidence, regulatory relationships and the long-term interests of the organisation.
+                  </p>
+                  <p>
+                    Drawing on investigative insight, regulatory understanding and commercial judgement, we help decision-makers understand the implications of their circumstances, evaluate their options and determine an appropriate course of action.
+                  </p>
+                </div>
+              </div>
+            </AnimatedSection>
+          </div>
+        </section>
+
+        <section className="bg-[#250238] px-[var(--side-padding)] py-20 text-white lg:py-28">
+          <div className="mx-auto max-w-[1459px]">
+            <AnimatedSection>
+              <div className="mb-12 flex items-end justify-between border-b border-white/20 pb-6">
+                <div>
+                  <p className="small-title mb-3 text-[#FF9933]">Areas of expertise</p>
+                  <h2 className="max-w-[16ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">Strategic advisory across complex challenges</h2>
+                </div>
+              </div>
+            </AnimatedSection>
+
+            <div className="grid gap-px overflow-hidden border border-white/15 bg-white/15 sm:grid-cols-2 lg:grid-cols-5">
+              {advisoryAreas.map((area, index) => (
+                <AnimatedSection key={area.title} delay={index * 0.07} className="h-full">
+                  <article className="group flex h-full min-h-[300px] flex-col justify-between bg-[#250238] p-6 transition-all duration-500 hover:-translate-y-2 hover:bg-[#3c1451] lg:min-h-[350px]">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#FF9933]/70 text-sm text-[#FF9933] transition-colors duration-300 group-hover:bg-[#FF9933] group-hover:text-[#250238]">
+                      {String(index + 1).padStart(2, '0')}
+                    </span>
+                    <div>
+                      <h3 className="mb-4 text-[clamp(1.25rem,1.5vw,1.75rem)] leading-[1.12] tracking-[-0.03em]">{area.title}</h3>
+                      <p className="text-white/75" style={{ fontSize: '16px', lineHeight: '1.55' }}>{area.text}</p>
+                    </div>
+                  </article>
+                </AnimatedSection>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="overflow-hidden bg-[#fff7e6] px-[var(--side-padding)] py-20 text-navy lg:py-28">
+          <div className="mx-auto max-w-[1459px]">
+            <AnimatedSection>
+              <div className="mb-14 grid items-end gap-6 lg:grid-cols-[1fr_0.75fr]">
+                <div>
+                  <p className="small-title mb-4 text-navy/60">Our approach</p>
+                  <h2 className="max-w-[14ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">From complexity to informed action</h2>
+                </div>
+                <p className="max-w-[38rem] lg:justify-self-end">
+                  Complex organisational challenges rarely have straightforward answers. The right course of action requires an understanding of the facts, the regulatory and commercial environment, stakeholder interests and potential consequences.
+                </p>
+              </div>
+            </AnimatedSection>
+
+            <div className="grid border-y border-navy/20 sm:grid-cols-2 lg:grid-cols-4">
+              {advisoryApproach.map((item, index) => (
+                <AnimatedSection key={item.step} delay={index * 0.08} className="h-full">
+                  <article className="group h-full border-b border-navy/15 px-0 py-8 transition-all duration-300 hover:px-5 sm:border-r sm:border-navy/15 sm:px-6 lg:border-b-0 lg:first:pl-0">
+                    <p className="mb-12 text-sm font-medium tracking-[0.18em] text-navy/45">{item.step}</p>
+                    <h3 className="mb-4 text-[clamp(1.5rem,2vw,2.25rem)] leading-none tracking-[-0.03em]">{item.title}</h3>
+                    <p style={{ fontSize: '16px', lineHeight: '1.55' }}>{item.text}</p>
+                  </article>
+                </AnimatedSection>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-white px-[var(--side-padding)] py-20 text-navy lg:py-28">
+          <div className="mx-auto grid max-w-[1459px] items-stretch gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+            <AnimatedSection>
+              <div className="relative min-h-[420px] overflow-hidden lg:min-h-[560px]">
+                <Image src="/advisory.jpeg" alt="Strategic advisory in practice" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover transition-transform duration-700 hover:scale-[1.03]" />
+              </div>
+            </AnimatedSection>
+            <AnimatedSection delay={0.12} className="flex">
+              <div className="flex flex-col justify-between bg-[#250238] p-8 text-white sm:p-12 lg:p-16">
+                <div>
+                  <p className="small-title mb-6 text-[#FF9933]">In practice</p>
+                  <h2 className="max-w-[16ch] text-[clamp(2.25rem,3.5vw,4rem)] leading-[1.05] tracking-[-0.04em]">Strategic advice for a membership body facing governance allegations</h2>
+                  <div className="mt-8 space-y-5 max-w-[43rem] text-white/80">
+                    <p>A membership body facing public allegations of governance failure engaged PGC to advise its board during the period between the allegations emerging and completion of an independent review.</p>
+                    <p>Our strategic counsel covered stakeholder communication, regulatory engagement, interim governance measures and the sequencing of public disclosures, helping the organisation navigate sustained scrutiny with a credible, considered approach.</p>
+                  </div>
+                </div>
+              </div>
+            </AnimatedSection>
+          </div>
+        </section>
+
+        <section className="bg-[#250238] px-[var(--side-padding)] py-20 text-white lg:py-24">
+          <AnimatedSection>
+            <div className="mx-auto flex max-w-[1459px] flex-col items-start justify-between gap-10 border-t border-white/20 pt-10 lg:flex-row lg:items-end">
+              <div>
+                <p className="small-title mb-5 text-[#FF9933]">Navigate complex organisational decisions</p>
+                <h2 className="max-w-[18ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">Deciding what happens next can be as consequential as understanding what has happened.</h2>
               </div>
               <Link href="/contact" className="button-primary shrink-0 border-[#FF9933] text-[#FF9933]">
                 Speak to our team
