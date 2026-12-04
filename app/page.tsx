@@ -105,7 +105,7 @@ export default function Home() {
             <div className="mt-4 h-px w-full bg-[#FF9933]" />
           </div>
 
-          <div className="grid items-start gap-8 lg:grid-cols-[450px_minmax(0,1fr)] lg:gap-14">
+          <div className="grid items-start gap-8 lg:grid-cols-[450px_minmax(0,1fr)] lg:gap-20">
             <AnimatedSection>
               <h2 className="max-w-none whitespace-nowrap text-white" style={{
                 fontFamily: 'var(--font-effra), sans-serif',
