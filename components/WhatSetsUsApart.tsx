@@ -67,21 +67,23 @@ export default function WhatSetsUsApart() {
   const [activeIndex, setActiveIndex] = useState(0)
 
   return (
-    <section className="overflow-hidden bg-[#fff7e6] px-[var(--side-padding)] py-16 text-[#250238] sm:py-20 lg:py-24">
-      <div className="mx-auto max-w-[1440px]">
-        <div className="mb-12 flex flex-col gap-8 border-b border-[#250238]/15 pb-8 sm:mb-14 lg:flex-row lg:items-end lg:justify-between">
+    <section className="relative isolate overflow-hidden bg-[#250238] px-[var(--side-padding)] py-16 text-white sm:py-20 lg:py-24">
+      <div aria-hidden="true" className="pointer-events-none absolute -left-24 top-16 h-72 w-72 rounded-full bg-[#FF9933]/20 blur-3xl" />
+      <div aria-hidden="true" className="pointer-events-none absolute -bottom-36 -right-20 h-[26rem] w-[26rem] rounded-full bg-[#9a6bb2]/25 blur-3xl" />
+      <div className="relative z-10 mx-auto max-w-[1440px]">
+        <div className="mb-12 flex flex-col gap-8 border-b border-white/20 pb-8 sm:mb-14 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="small-title mb-4 text-[#250238]/55">Our Difference</p>
-            <h2 className="max-w-[12em] text-[clamp(2.25rem,4vw,4.25rem)] font-semibold leading-[1.02] tracking-[-0.045em]">
+            <p className="small-title mb-4 text-[#FF9933]">Our Difference</p>
+            <h2 className="max-w-[12em] text-[clamp(2.25rem,4vw,4.25rem)] font-semibold leading-[1.02] tracking-[-0.045em] text-white">
               What Sets ParametricGC Apart
             </h2>
           </div>
-          <p className="max-w-[35rem] text-[clamp(1.05rem,1.25vw,1.25rem)] leading-[1.65] text-[#250238]/70 lg:text-right">
+          <p className="max-w-[35rem] text-[clamp(1.05rem,1.25vw,1.25rem)] leading-[1.65] text-white/75 lg:text-right">
             Five qualities that shape how we work and the value we bring.
           </p>
         </div>
 
-        <div className="grid border-t border-[#250238]/15 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="grid border-t border-white/20 sm:grid-cols-2 lg:grid-cols-5">
           {qualities.map((quality, index) => {
             const isActive = activeIndex === index
 
@@ -90,16 +92,16 @@ export default function WhatSetsUsApart() {
                 key={quality.title}
                 type="button"
                 onClick={() => setActiveIndex(isActive ? -1 : index)}
-                className={`group relative min-h-[290px] border-b border-[#250238]/15 p-6 text-left transition-all duration-500 sm:p-7 lg:min-h-[360px] lg:border-b-0 lg:border-r lg:p-8 ${
+                className={`group relative min-h-[290px] border-b border-white/15 p-6 text-left transition-all duration-500 sm:p-7 lg:min-h-[360px] lg:border-b-0 lg:border-r lg:p-8 ${
                   isActive
-                    ? 'bg-[#250238] text-white shadow-[0_22px_50px_rgba(36,2,55,0.16)]'
-                    : 'bg-white/30 text-[#250238] hover:bg-white'
+                    ? 'bg-[#fff7e6] text-[#250238] shadow-[0_22px_50px_rgba(0,0,0,0.24)]'
+                    : 'bg-white/5 text-white hover:bg-white/10'
                 } ${index === 0 ? 'sm:border-l lg:border-l' : ''}`}
                 aria-expanded={isActive}
               >
                 <div
                   className={`mb-10 h-12 w-12 transition-all duration-500 lg:h-14 lg:w-14 ${
-                    isActive ? 'scale-110 text-[#FF9933]' : 'text-[#250238]/55 group-hover:text-[#FF9933]'
+                    isActive ? 'scale-110 text-[#FF9933]' : 'text-white/55 group-hover:text-[#FF9933]'
                   }`}
                 >
                   {quality.icon}
@@ -107,7 +109,7 @@ export default function WhatSetsUsApart() {
 
                 <span
                   className={`mb-4 block text-xs font-semibold uppercase tracking-[0.16em] ${
-                    isActive ? 'text-[#FF9933]' : 'text-[#250238]/45'
+                    isActive ? 'text-[#FF9933]' : 'text-white/50'
                   }`}
                 >
                   {quality.number}
@@ -122,7 +124,7 @@ export default function WhatSetsUsApart() {
                     isActive ? 'mt-5 grid-rows-[1fr] opacity-100' : 'mt-0 grid-rows-[0fr] opacity-0'
                   }`}
                 >
-                  <p className="overflow-hidden text-[0.95rem] leading-[1.55] text-white/75">
+                  <p className={`overflow-hidden text-[0.95rem] leading-[1.55] ${isActive ? 'text-[#250238]/75' : 'text-white/75'}`}>
                     {quality.text}
                   </p>
                 </div>
@@ -131,7 +133,7 @@ export default function WhatSetsUsApart() {
                   className={`absolute bottom-6 right-6 flex h-9 w-9 items-center justify-center rounded-full border text-xl transition-all duration-300 sm:bottom-7 sm:right-7 lg:bottom-8 lg:right-8 ${
                     isActive
                       ? 'rotate-45 border-[#FF9933] text-[#FF9933]'
-                      : 'border-[#250238]/20 text-[#250238] group-hover:border-[#250238]'
+                      : 'border-white/25 text-white group-hover:border-[#FF9933] group-hover:text-[#FF9933]'
                   }`}
                   aria-hidden="true"
                 >

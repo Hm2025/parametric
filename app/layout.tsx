@@ -1,8 +1,7 @@
 import type { Metadata } from 'next'
 import localFont from 'next/font/local'
 import './globals.css'
-import Header from '@/components/Header'
-import Footer from '@/components/Footer'
+import SiteShell from '@/components/SiteShell'
 
 const effra = localFont({
   src: [
@@ -28,9 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body className={`${effra.variable} antialiased`}>
-        <Header />
-        <main className="pt-[5.5rem] lg:pt-[6.5rem]">{children}</main>
-        <Footer />
+        <SiteShell>{children}</SiteShell>
       </body>
     </html>
   )

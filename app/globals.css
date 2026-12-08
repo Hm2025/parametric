@@ -58,6 +58,10 @@ figcaption {
   line-height: 145% !important;
 }
 
+.service-detail-copy p:not(.small-title) {
+  font-size: calc(20px - 2pt) !important;
+}
+
 h1,
 h2,
 h3,
@@ -327,6 +331,20 @@ h6 {
     height: 80px;
     animation-delay: 10s;
   }
+}
+
+footer p:not(.small-title),
+footer li {
+  font-size: calc(20px - 2pt) !important;
+}
+
+footer .small-title {
+  font-size: calc(0.8125rem - 2pt) !important;
+  text-transform: none;
+}
+
+footer .text-xs {
+  font-size: calc(0.75rem - 2pt) !important;
 }
 
 @keyframes float {

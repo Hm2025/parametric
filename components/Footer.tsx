@@ -1,6 +1,10 @@
 import Link from 'next/link'
 import { legalPages } from '@/lib/data'
 
+function toSentenceCase(text: string) {
+  return text.charAt(0).toUpperCase() + text.slice(1).toLowerCase()
+}
+
 export default function Footer() {
   return (
     <footer className="bg-white overflow-hidden relative pt-20 pb-14 px-[var(--side-padding)]" style={{ color: '#250238' }}>
@@ -9,10 +13,10 @@ export default function Footer() {
           {/* Sitemap */}
           <div>
             <h4 className="small-title footer-brand-text mb-5">Sitemap</h4>
-            <ul className="flex flex-col gap-4 text-sm uppercase tracking-wider font-semibold">
+            <ul className="flex flex-col gap-4 text-sm tracking-wider font-semibold">
               <li><Link href="/about" className="footer-brand-text hover:text-[#250238] transition-colors">About</Link></li>
-              <li><Link href="/people" className="footer-brand-text hover:text-[#250238] transition-colors">Our Team</Link></li>
-              <li><Link href="/news" className="footer-brand-text hover:text-[#250238] transition-colors">News & Briefings</Link></li>
+              <li><Link href="/people" className="footer-brand-text hover:text-[#250238] transition-colors">Our team</Link></li>
+              <li><Link href="/news" className="footer-brand-text hover:text-[#250238] transition-colors">News &amp; briefings</Link></li>
               <li><Link href="/podcast" className="footer-brand-text hover:text-[#250238] transition-colors">Podcast</Link></li>
               <li><Link href="/contact" className="footer-brand-text hover:text-[#250238] transition-colors">Contact</Link></li>
             </ul>
@@ -20,8 +24,8 @@ export default function Footer() {
 
           {/* Services */}
           <div>
-            <h4 className="small-title footer-brand-text mb-5">Our Services</h4>
-            <ul className="flex flex-col gap-4 text-sm uppercase tracking-wider font-semibold">
+            <h4 className="small-title footer-brand-text mb-5">Our services</h4>
+            <ul className="flex flex-col gap-4 text-sm tracking-wider font-semibold">
               <li><Link href="/expertise/regulatory-and-compliance" className="footer-brand-text hover:text-[#250238] transition-colors">Investigation</Link></li>
               <li><Link href="/expertise/special-situations-advisory" className="footer-brand-text hover:text-[#250238] transition-colors">Governance</Link></li>
               <li><Link href="/expertise/forensic-investigations-and-intelligence" className="footer-brand-text hover:text-[#250238] transition-colors">Advisory</Link></li>
@@ -55,11 +59,11 @@ export default function Footer() {
         </div>
 
         {/* Bottom row */}
-        <div className="mt-16 pt-6 border-t border-[var(--border-color)] flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4 text-xs uppercase tracking-wider opacity-70 footer-brand-text font-semibold">
+        <div className="mt-16 pt-6 border-t border-[var(--border-color)] flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4 text-xs tracking-wider opacity-70 footer-brand-text font-semibold">
           <p>Designed by ParametricGC</p>
           <div className="flex flex-wrap gap-6">
               {legalPages.map((p) => (
-                <span key={p.slug} className="footer-brand-text">{p.title}</span>
+                <span key={p.slug} className="footer-brand-text">{toSentenceCase(p.title)}</span>
               ))}
           </div>
         </div>

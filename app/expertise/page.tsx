@@ -1,9 +1,8 @@
 import Image from 'next/image'
 import AnimatedSection from '@/components/AnimatedSection'
-import ServiceDisciplines from '@/components/ServiceDisciplines'
+import TrustedByMultinationals from '@/components/TrustedByMultinationals'
 import WhenOrganisationsNeedUs from '@/components/WhenOrganisationsNeedUs'
 import OurApproach from '@/components/OurApproach'
-import WhatSetsUsApart from '@/components/WhatSetsUsApart'
 import DiscussYourNeeds from '@/components/DiscussYourNeeds'
 
 export default function ExpertiseIndexPage() {
@@ -29,23 +28,10 @@ export default function ExpertiseIndexPage() {
         </div>
       </section>
 
-      <section className="section-padding bg-[#250238] pt-16 text-white lg:pt-24">
-        <div className="mx-auto max-w-content">
-          <div className="border-t border-[var(--border-color)] pt-8 lg:pt-10">
-            <AnimatedSection>
-              <h2 className="small-title mb-12 border-b border-[var(--border-color)] pb-4 font-bold text-white lg:mb-20">Services</h2>
-            </AnimatedSection>
-            <AnimatedSection className="mb-14 max-w-4xl lg:mb-20">
-              <p className="text-white" style={{ fontFamily: 'Montserrat, sans-serif', fontWeight: 300, fontStyle: 'normal', fontSize: '20px', lineHeight: '1.6', letterSpacing: '0.01em', margin: 0 }}>ParametricGC brings together four interconnected disciplines that help organizations move from uncertainty to informed, defensible action. Each discipline can be engaged independently, while drawing on the insight and expertise of the others where needed.</p>
-            </AnimatedSection>
-            <ServiceDisciplines />
-          </div>
-        </div>
-      </section>
+      <TrustedByMultinationals />
 
       <WhenOrganisationsNeedUs />
       <OurApproach />
-      <WhatSetsUsApart />
       <DiscussYourNeeds />
     </>
   )

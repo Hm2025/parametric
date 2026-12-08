@@ -185,7 +185,7 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
 
   if (slug === 'special-situations-advisory') {
     return (
-      <>
+      <div className="service-detail-copy">
         <section className="article-hero relative -mt-[6rem] flex min-h-[620px] items-end overflow-hidden bg-navy pt-[6rem] lg:-mt-[8rem] lg:min-h-[680px] lg:pt-[8rem]">
           <Image src="/govern1.jpeg" alt="Governance and organisational accountability" fill priority sizes="100vw" className="object-cover object-center" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#180721]/95 via-[#180721]/65 to-[#180721]/10" />
@@ -315,13 +315,13 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
             </div>
           </AnimatedSection>
         </section>
-      </>
+      </div>
     )
   }
 
   if (slug === 'regulatory-and-compliance') {
     return (
-      <>
+      <div className="service-detail-copy">
         <section className="article-hero relative -mt-[6rem] flex min-h-[620px] items-end overflow-hidden bg-navy pt-[6rem] lg:-mt-[8rem] lg:min-h-[680px] lg:pt-[8rem]">
           <Image src="/invistage.jpeg" alt="Independent investigations" fill priority sizes="100vw" className="object-cover object-center" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#180721]/95 via-[#180721]/65 to-[#180721]/10" />
@@ -451,13 +451,13 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
             </div>
           </AnimatedSection>
         </section>
-      </>
+      </div>
     )
   }
 
   if (slug === 'forensic-investigations-and-intelligence') {
     return (
-      <>
+      <div className="service-detail-copy">
         <section className="article-hero relative -mt-[6rem] flex min-h-[620px] items-end overflow-hidden bg-navy pt-[6rem] lg:-mt-[8rem] lg:min-h-[680px] lg:pt-[8rem]">
           <Image src="/advisory.jpeg" alt="Independent strategic advisory" fill priority sizes="100vw" className="object-cover object-center" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#180721]/95 via-[#180721]/65 to-[#180721]/10" />
@@ -587,13 +587,13 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
             </div>
           </AnimatedSection>
         </section>
-      </>
+      </div>
     )
   }
 
   if (slug === 'dispute-resolution') {
     return (
-      <>
+      <div className="service-detail-copy">
         <section className="article-hero relative -mt-[6rem] flex min-h-[620px] items-end overflow-hidden bg-navy pt-[6rem] lg:-mt-[8rem] lg:min-h-[680px] lg:pt-[8rem]">
           <Image
             src="/traning.jpeg"
@@ -730,7 +730,7 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
             </div>
           </AnimatedSection>
         </section>
-      </>
+      </div>
     )
   }
 
