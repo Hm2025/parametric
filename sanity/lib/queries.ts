@@ -22,6 +22,26 @@ export interface SanityInlineImage {
   alt?: string
 }
 
+export interface Newsletter {
+  _id: string
+  title: string
+  publishedAt: string
+  coverImageUrl: string
+  pdfUrl: string
+  pdfFilename?: string
+}
+
+export interface ThoughtLeadership {
+  _id: string
+  title: string
+  slug: string
+  source: string
+  externalUrl: string
+  publishedAt: string
+  coverImageUrl?: string
+  coverImageAlt?: string
+}
+
 const postFields = `{
   _id,
   title,
@@ -61,4 +81,46 @@ export async function getRelatedNews(slug: string) {
     { slug },
     { next: { revalidate: 3600, tags: ['sanity-news'] } },
   )
+}
+
+export async function getPublishedNewsletters() {
+  try {
+    assertSanityConfigured()
+    return await sanityClient.fetch<Newsletter[]>(
+      `*[_type == "newsletter" && defined(pdfFile.asset) && publishedAt <= now()] | order(publishedAt desc) {
+        _id,
+        title,
+        publishedAt,
+        "coverImageUrl": coverImage.asset->url,
+        "pdfUrl": pdfFile.asset->url,
+        "pdfFilename": pdfFile.asset->originalFilename
+      }`,
+      {},
+      { next: { revalidate: 3600, tags: ['sanity-newsletters'] } },
+    )
+  } catch {
+    return []
+  }
+}
+
+export async function getPublishedThoughtLeadership() {
+  try {
+    assertSanityConfigured()
+    return await sanityClient.fetch<ThoughtLeadership[]>(
+      `*[_type == "thoughtLeadership" && defined(externalUrl) && publishedAt <= now()] | order(publishedAt desc) {
+        _id,
+        title,
+        "slug": slug.current,
+        source,
+        externalUrl,
+        publishedAt,
+        "coverImageUrl": coverImage.asset->url,
+        "coverImageAlt": coalesce(coverImage.alt, title)
+      }`,
+      {},
+      { next: { revalidate: 3600, tags: ['sanity-thought-leadership'] } },
+    )
+  } catch {
+    return []
+  }
 }

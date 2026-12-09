@@ -12,7 +12,11 @@ export async function POST(request: Request) {
   }
 
   revalidateTag('sanity-news', 'max')
+  revalidateTag('sanity-newsletters', 'max')
+  revalidateTag('sanity-thought-leadership', 'max')
   revalidatePath('/news')
+  revalidatePath('/newsletter')
+  revalidatePath('/thought-leadership')
 
   return NextResponse.json({ revalidated: true })
 }

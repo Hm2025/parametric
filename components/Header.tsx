@@ -9,13 +9,17 @@ import { services } from '@/lib/data'
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
   const [megaOpen, setMegaOpen] = useState(false)
+  const [insightOpen, setInsightOpen] = useState(false)
   const pathname = usePathname()
   const megaMenuRef = useRef<HTMLDivElement | null>(null)
   const servicesTriggerRef = useRef<HTMLButtonElement | null>(null)
+  const insightMenuRef = useRef<HTMLDivElement | null>(null)
+  const insightTriggerRef = useRef<HTMLButtonElement | null>(null)
 
   useEffect(() => {
     setMenuOpen(false)
     setMegaOpen(false)
+    setInsightOpen(false)
   }, [pathname])
 
   useEffect(() => {
@@ -46,13 +50,39 @@ export default function Header() {
     }
   }, [megaOpen])
 
+  useEffect(() => {
+    if (!insightOpen) return
+
+    const handleClickOutside = (event: MouseEvent) => {
+      const target = event.target as Node
+      const clickedInsideMenu = insightMenuRef.current?.contains(target)
+      const clickedTrigger = insightTriggerRef.current?.contains(target)
+
+      if (!clickedInsideMenu && !clickedTrigger) {
+        setInsightOpen(false)
+      }
+    }
+
+    document.addEventListener('mousedown', handleClickOutside)
+
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside)
+    }
+  }, [insightOpen])
+
   const navLinks = [
     { label: 'About', href: '/about' },
     { label: 'Our Services', href: '/expertise', hasMega: true },
     { label: 'Our Team', href: '/people' },
+    { label: 'Insight', href: '/news', hasInsight: true },
+    { label: 'Contact Us', href: '/contact' },
+  ]
+
+  const insightMenu = [
     { label: 'News & Briefings', href: '/news' },
     { label: 'Podcast', href: '/podcast' },
-    { label: 'Contact Us', href: '/contact' },
+    { label: 'Newsletter', href: '/newsletter' },
+    { label: 'Thought Leadership', href: '/thought-leadership' },
   ]
 
   const expertiseMenu = [
@@ -124,6 +154,27 @@ export default function Header() {
                       />
                     </button>
                   </div>
+                ) : link.hasInsight ? (
+                  <div className="flex items-center gap-1">
+                    <Link
+                      href="/news"
+                      className="small-title relative -mx-8 block px-8 py-5 text-navy transition-colors hover:text-gold"
+                    >
+                      {link.label}
+                    </Link>
+                    <button
+                      ref={insightTriggerRef}
+                      type="button"
+                      aria-label={insightOpen ? 'Close insight menu' : 'Open insight menu'}
+                      aria-expanded={insightOpen}
+                      onClick={() => setInsightOpen((value) => !value)}
+                      className="flex h-8 w-8 items-center justify-center text-navy transition-colors hover:text-gold"
+                    >
+                      <span
+                        className={`mt-[-1px] inline-block h-[0.45em] w-[0.45em] border-r border-t border-current transition-transform duration-200 ${insightOpen ? 'rotate-[315deg]' : 'rotate-[135deg]'}`}
+                      />
+                    </button>
+                  </div>
                 ) : (
                   <Link
                     href={link.href}
@@ -173,8 +224,7 @@ export default function Header() {
                               <div className="absolute inset-0 bg-gradient-to-t from-[#17071d]/65 via-transparent to-transparent" />
                             </div>
                             <div className="flex flex-1 flex-col justify-end pt-4">
-                              <p className="mb-2 text-[10px] font-medium uppercase tracking-[0.24em] text-[#f7d7aa]">Service</p>
-                              <h3 className="text-[28px] leading-[1.05] tracking-[-0.05em] text-white" style={{ fontFamily: 'var(--font-effra), sans-serif', fontWeight: 300 }}>
+                              <h3 className="mb-2 text-[28px] leading-[1.05] tracking-[-0.05em] text-white" style={{ fontFamily: 'var(--font-effra), sans-serif', fontWeight: 300 }}>
                                 {service.title}
                               </h3>
                               <p className="mt-2 max-w-[28ch] text-sm leading-relaxed text-white/70">
@@ -185,6 +235,24 @@ export default function Header() {
                         ))}
                       </div>
                     </div>
+                  </div>
+                )}
+
+                {link.hasInsight && insightOpen && (
+                  <div
+                    ref={insightMenuRef}
+                    className="absolute left-1/2 top-full z-40 mt-3 w-64 -translate-x-1/2 overflow-hidden rounded-[16px] border border-navy/10 bg-white py-2 shadow-[0_24px_60px_rgba(36,2,55,0.16)]"
+                  >
+                    {insightMenu.map((item) => (
+                      <Link
+                        key={item.label}
+                        href={item.href}
+                        className="block px-5 py-3 text-sm font-medium text-navy transition-colors hover:bg-sand hover:text-[#a95400]"
+                        onClick={() => setInsightOpen(false)}
+                      >
+                        {item.label}
+                      </Link>
+                    ))}
                   </div>
                 )}
               </div>
@@ -233,6 +301,20 @@ export default function Header() {
                         onClick={() => setMenuOpen(false)}
                       >
                         {s.title}
+                      </Link>
+                    ))}
+                  </div>
+                )}
+                {link.hasInsight && (
+                  <div className="pb-4 pl-4 flex flex-col gap-2">
+                    {insightMenu.map((item) => (
+                      <Link
+                        key={item.label}
+                        href={item.href}
+                        className="text-navy/70 uppercase text-sm py-1 transition-colors hover:text-gold"
+                        onClick={() => setMenuOpen(false)}
+                      >
+                        {item.label}
                       </Link>
                     ))}
                   </div>

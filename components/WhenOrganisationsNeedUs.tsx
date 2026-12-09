@@ -30,7 +30,7 @@ export default function WhenOrganisationsNeedUs() {
         <div className="mb-10 border-b border-[#250238]/15 pb-6 lg:mb-14">
           <p className="small-title mb-4 text-[#250238]/55">Our Expertise</p>
           <h2 className="max-w-[12em] text-[clamp(2.25rem,4vw,4.25rem)] font-semibold leading-[1.02] tracking-[-0.045em]">
-            When Organizations Need Us
+            When Organizations<br />Need Us
           </h2>
         </div>
 

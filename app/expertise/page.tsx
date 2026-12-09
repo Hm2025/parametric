@@ -3,6 +3,7 @@ import AnimatedSection from '@/components/AnimatedSection'
 import TrustedByMultinationals from '@/components/TrustedByMultinationals'
 import WhenOrganisationsNeedUs from '@/components/WhenOrganisationsNeedUs'
 import OurApproach from '@/components/OurApproach'
+import WhyChooseParametric from '@/components/WhyChooseParametric'
 import DiscussYourNeeds from '@/components/DiscussYourNeeds'
 
 export default function ExpertiseIndexPage() {
@@ -32,6 +33,7 @@ export default function ExpertiseIndexPage() {
 
       <WhenOrganisationsNeedUs />
       <OurApproach />
+      <WhyChooseParametric />
       <DiscussYourNeeds />
     </>
   )

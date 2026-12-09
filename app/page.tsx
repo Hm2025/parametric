@@ -1,4 +1,5 @@
 import AnimatedSection from '@/components/AnimatedSection'
+import DiscussYourNeeds from '@/components/DiscussYourNeeds'
 import NewsCards from '@/components/NewsCards'
 import ServicesSection from '@/components/ServicesSection'
 import TestimonialsCarousel from '@/components/TestimonialsCarousel'
@@ -24,7 +25,8 @@ export default async function Home() {
         <div className="relative z-10 mx-auto flex min-h-[calc(100vh-6rem)] max-w-content items-center justify-center lg:min-h-[calc(100vh-8rem)]">
           <AnimatedSection className="w-full">
             <h1 className="mx-auto text-center text-white transition-transform duration-700 hover:scale-[1.01]" style={{ fontFamily: 'Montserrat, sans-serif', fontWeight: 400, fontStyle: 'normal', fontSize: '80px', lineHeight: '112%', letterSpacing: '-0.01em', textAlign: 'center' }}>
-              <span className="block">Independent expertise and Clarity for the decisions that matter</span>
+              <span className="block">Bringing clarity to complexity.</span>
+              <span className="block">Enabling better decisions.</span>
             </h1>
           </AnimatedSection>
         </div>
@@ -42,21 +44,22 @@ export default async function Home() {
           <div className="grid min-w-0 items-start gap-8 lg:grid-cols-2 lg:gap-x-10 lg:gap-y-10 2xl:grid-cols-[363px_480px_478px] 2xl:justify-between 2xl:gap-0 2xl:pl-[18px] 2xl:pt-[47px]">
             <AnimatedSection className="min-w-0 lg:col-span-2 2xl:col-span-1">
               <h3 className="m-0 max-w-[363px] text-[clamp(2rem,2.08vw,2.5rem)] font-normal leading-[1.35] tracking-[0.02em] text-[#250238] 2xl:text-[40px]" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-                <span className="block">Independent judgement.</span>
-                <span className="block">Multidisciplinary expertise.</span>
+                <span className="block">Establishing facts.</span>
+                <span className="block">Enabling decisions.</span>
+                <span className="block">Strengthening organizations.</span>
               </h3>
             </AnimatedSection>
 
             <AnimatedSection delay={0.15} className="min-w-0">
               <div className="grid gap-8 2xl:gap-[68px]">
                 <p className="m-0 text-left text-[clamp(1rem,1.05vw,1.25rem)] leading-[1.45] tracking-[0.02em] 2xl:text-[20px]">
-                  In an era of heightened regulatory scrutiny, complex cross-border exposure and growing demands for corporate accountability, organisational decisions carry significant consequences. Parametric GC works alongside general counsel, boards and senior compliance leaders to navigate these complex and sensitive situations. We provide independent investigations, strategic advice and specialist advisory support across financial fraud, corporate misconduct, governance and organisational risk.
+                  In an environment of heightened regulatory scrutiny, cross-border risks, and growing demands for corporate accountability, organizations need sound judgment when navigating sensitive and complex issues. Parametric Global Consulting works with general counsel, boards, and senior compliance leaders, providing independent investigations and strategic advice across financial fraud, corporate misconduct, governance, and organizational risk.
                 </p>
                 <p className="m-0 text-left text-[clamp(1rem,1.05vw,1.25rem)] leading-[1.45] tracking-[0.02em] 2xl:hidden">
-                  Our approach brings together expertise across law, investigations, forensic accounting, compliance, and strategic advisory. This multidisciplinary perspective allows us to look beyond the immediate issue, understand the wider organizational context, and provide objective findings and practical advice that support sound, defensible decisions.
+                  Our work brings together expertise in law, investigations, forensic accounting, compliance, and strategic advisory. This multidisciplinary perspective enables us to look beyond the immediate issue, understand the wider organizational context, and provide objective findings and practical advice that support defensible decisions.
                 </p>
                 <p className="m-0 hidden text-left text-[20px] leading-[1.45] tracking-[0.02em] 2xl:block">
-                  Our approach brings together expertise across law, investigations, forensic accounting, compliance, and strategic advisory. This multidisciplinary perspective allows us to look beyond the immediate issue, understand the wider organizational context, and provide objective findings and practical advice that support sound, defensible decisions.
+                  Our work brings together expertise in law, investigations, forensic accounting, compliance, and strategic advisory. This multidisciplinary perspective enables us to look beyond the immediate issue, understand the wider organizational context, and provide objective findings and practical advice that support defensible decisions.
                 </p>
               </div>
             </AnimatedSection>
@@ -64,16 +67,16 @@ export default async function Home() {
             <AnimatedSection delay={0.2} className="min-w-0">
               <div className="grid gap-8 2xl:gap-[68px]">
                 <p className="m-0 text-left text-[clamp(1rem,1.05vw,1.25rem)] leading-[1.45] tracking-[0.02em] 2xl:hidden">
-                  We combine this depth of expertise with an agile, responsive approach to delivery. Our deliberately senior-led model ensures experienced professionals remain closely involved throughout each engagement, adapting to the needs and complexities of the assignment while maintaining the highest standards of professional integrity, discretion and evidentiary rigour.
+                  We combine this depth of expertise with agile, responsive delivery. Our senior-led model ensures experienced professionals remain closely involved throughout each engagement, adapting to its demands while maintaining professional integrity, discretion, and evidentiary rigor.
                 </p>
                 <p className="m-0 text-left text-[clamp(1rem,1.05vw,1.25rem)] leading-[1.45] tracking-[0.02em] 2xl:hidden">
-                  Whether establishing the facts, advising on a complex issue, or supporting organizational improvement, our focus is on helping clients address challenges effectively and strengthen their organizational resilience.
+                  Whether establishing the facts, advising on complex issues, or supporting organizational improvement, our focus is on helping clients make sound decisions and strengthen organizational resilience.
                 </p>
                 <p className="m-0 hidden text-left text-[20px] leading-[1.45] tracking-[0.02em] 2xl:block">
-                  We combine this depth of expertise with an agile, responsive approach to delivery. Our deliberately senior-led model ensures experienced professionals remain closely involved throughout each engagement, adapting to the needs and complexities of the assignment while maintaining the highest standards of professional integrity, discretion and evidentiary rigour.
+                  We combine this depth of expertise with agile, responsive delivery. Our senior-led model ensures experienced professionals remain closely involved throughout each engagement, adapting to its demands while maintaining professional integrity, discretion, and evidentiary rigor.
                 </p>
                 <p className="m-0 hidden text-left text-[20px] leading-[1.45] tracking-[0.02em] 2xl:block">
-                  Whether establishing the facts, advising on a complex issue, or supporting organizational improvement, our focus is on helping clients address challenges effectively and strengthen their organizational resilience.
+                  Whether establishing the facts, advising on complex issues, or supporting organizational improvement, our focus is on helping clients make sound decisions and strengthen organizational resilience.
                 </p>
               </div>
             </AnimatedSection>
@@ -101,6 +104,8 @@ export default async function Home() {
           <NewsCards articles={featuredArticles} showImages />
         </div>
       </section>
+
+      <DiscussYourNeeds />
     </>
   )
 }

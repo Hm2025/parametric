@@ -6,27 +6,27 @@ const principles = [
   {
     number: '01',
     title: 'Understand the context',
-    text: 'We move quickly to understand the circumstances, identify the issues that matter, and clarify the decisions that need to be made.',
+    text: 'We take time to understand the circumstances, organisational dynamics and wider implications of each assignment. This helps us identify what matters and determine the right approach.',
   },
   {
     number: '02',
     title: 'Apply experienced judgment',
-    text: 'Senior practitioners remain closely involved throughout each engagement, bringing depth of attention and the right combination of expertise.',
+    text: 'Our senior practitioners bring independent thinking, sound judgement, and direct experience to every engagement. They remain closely involved, adapting their approach to the demands of each assignment.',
   },
   {
     number: '03',
     title: 'Look beyond the immediate issue',
-    text: 'We examine the wider organisational context, underlying weaknesses, and practical opportunities for meaningful action.',
+    text: 'We examine the wider organizational factors, underlying weaknesses, and risks surrounding each issue. This helps clients see the full picture and identify what needs to change.',
   },
   {
     number: '04',
     title: 'Deliver durable outcomes',
-    text: 'Where appropriate, we strengthen governance, improve processes, and build capability beyond establishing what happened.',
+    text: 'We translate findings and advice into clear, actionable recommendations. Where appropriate, we help strengthen governance, improve processes, and build organizational capability.',
   },
 ]
 
 export default function OurApproach() {
-  const [activeIndex, setActiveIndex] = useState(0)
+  const [activeIndex, setActiveIndex] = useState(-1)
 
   return (
     <section className="relative isolate overflow-hidden bg-[#250238] px-[var(--side-padding)] py-16 text-white sm:py-20 lg:py-24">
@@ -48,65 +48,59 @@ export default function OurApproach() {
               <span className="block text-[#FF9933]">Experienced delivery.</span>
             </h2>
 
-            <div className="mt-9 space-y-5 max-w-[37rem] text-[clamp(1rem,1.15vw,1.15rem)] leading-[1.65] text-white/75">
-              <p>
-                We take a considered, context-led approach to each assignment, recognizing that complex organizational challenges rarely have straightforward answers. Our teams work quickly to understand the circumstances, identify the issues that matter, and bring the right combination of expertise to bear.
-              </p>
-              <p>
-                Our senior-led model ensures experienced practitioners remain closely involved throughout each engagement. Combined with agile, responsive delivery, this allows us to provide focused support, adapt to changing circumstances, and maintain the depth of attention each assignment demands.
-              </p>
-            </div>
           </div>
 
           <div className="border-t border-white/15">
             {principles.map((principle, index) => {
               const isActive = activeIndex === index
+              const panelId = `approach-principle-panel-${index}`
 
               return (
-                <button
-                  key={principle.title}
-                  type="button"
-                  onClick={() => setActiveIndex(isActive ? -1 : index)}
-                  className="group grid w-full grid-cols-[44px_minmax(0,1fr)_44px] items-center gap-4 border-b border-white/15 py-6 text-left sm:grid-cols-[64px_minmax(0,1fr)_44px] sm:py-8"
-                  aria-expanded={isActive}
-                >
-                  <span
-                    className={`text-sm font-semibold transition-colors duration-300 ${
-                      isActive ? 'text-[#FF9933]' : 'text-white/35 group-hover:text-white/70'
-                    }`}
+                <div key={principle.title} className="border-b border-white/15">
+                  <button
+                    type="button"
+                    onClick={() => setActiveIndex(isActive ? -1 : index)}
+                    className="group grid w-full grid-cols-[44px_minmax(0,1fr)_44px] items-center gap-4 py-6 text-left sm:grid-cols-[64px_minmax(0,1fr)_44px] sm:py-8"
+                    aria-expanded={isActive}
+                    aria-controls={panelId}
                   >
-                    {principle.number}
-                  </span>
-                  <span className="text-[clamp(1.35rem,2vw,2.25rem)] font-light leading-[1.08] tracking-[-0.035em]">
-                    {principle.title}
-                  </span>
-                  <span
-                    aria-hidden="true"
-                    className={`flex h-11 w-11 items-center justify-center rounded-full border text-2xl transition-all duration-300 ${
-                      isActive
-                        ? 'rotate-45 border-[#FF9933] bg-[#FF9933] text-[#250238]'
-                        : 'border-white/20 text-white group-hover:border-[#FF9933] group-hover:text-[#FF9933]'
+                    <span
+                      className={`text-sm font-semibold transition-colors duration-300 ${
+                        isActive ? 'text-[#FF9933]' : 'text-white/35 group-hover:text-white/70'
+                      }`}
+                    >
+                      {principle.number}
+                    </span>
+                    <span className="text-[clamp(1.35rem,2vw,2.25rem)] font-light leading-[1.08] tracking-[-0.035em]">
+                      {principle.title}
+                    </span>
+                    <span
+                      aria-hidden="true"
+                      className={`flex h-11 w-11 items-center justify-center rounded-full border text-2xl transition-all duration-300 ${
+                        isActive
+                          ? 'rotate-45 border-[#FF9933] bg-[#FF9933] text-[#250238]'
+                          : 'border-white/20 text-white group-hover:border-[#FF9933] group-hover:text-[#FF9933]'
+                      }`}
+                    >
+                      +
+                    </span>
+                  </button>
+                  <div
+                    id={panelId}
+                    className={`grid transition-[grid-template-rows,opacity] duration-500 ${
+                      isActive ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
                     }`}
+                    aria-hidden={!isActive}
                   >
-                    +
-                  </span>
-                </button>
+                    <div className="overflow-hidden">
+                      <p className="max-w-[46rem] pb-6 pl-[60px] pr-14 text-[clamp(1.05rem,1.25vw,1.25rem)] leading-[1.65] text-white/85 sm:pb-8 sm:pl-[80px]">
+                        {principle.text}
+                      </p>
+                    </div>
+                  </div>
+                </div>
               )
             })}
-          </div>
-        </div>
-
-        <div className="mt-12 overflow-hidden border-t border-white/15 pt-8 sm:mt-16 lg:mt-20">
-          <div
-            key={activeIndex}
-            className="grid gap-6 lg:grid-cols-[0.82fr_1.18fr] lg:gap-16"
-          >
-            <div className="hidden lg:block" />
-            <p className="animate-[approach-fade_450ms_cubic-bezier(0.16,1,0.3,1)_both] max-w-[46rem] text-[clamp(1.05rem,1.25vw,1.25rem)] leading-[1.65] text-white/85">
-              {activeIndex >= 0
-                ? principles[activeIndex].text
-                : 'Select a principle to explore how we approach complex assignments.'}
-            </p>
           </div>
         </div>
       </div>

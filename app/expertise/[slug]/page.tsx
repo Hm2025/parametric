@@ -78,8 +78,8 @@ const governanceAreas = [
 
 const governanceApproach = [
   { step: '01', title: 'Assess', text: 'Understand existing frameworks, controls and governance gaps.' },
-  { step: '02', title: 'Strengthen', text: 'Develop or improve policies, procedures and compliance programmes.' },
-  { step: '03', title: 'Implement', text: 'Support training, organisational adoption and effective oversight.' },
+  { step: '02', title: 'Strengthen', text: 'Develop or improve policies, procedures and compliance programs.' },
+  { step: '03', title: 'Implement', text: 'Support training, organizational adoption and effective oversight.' },
   { step: '04', title: 'Monitor', text: 'Establish mechanisms to assess progress and sustain improvements.' },
 ]
 
@@ -107,10 +107,10 @@ const investigationAreas = [
 ]
 
 const investigationApproach = [
-  { step: '01', title: 'Define', text: 'Establish the scope, issues to be examined and terms that will protect the integrity of the process.' },
-  { step: '02', title: 'Preserve', text: 'Secure relevant records, data and evidence while maintaining appropriate confidentiality.' },
-  { step: '03', title: 'Investigate', text: 'Test information through document review, interviews and carefully reasoned forensic analysis.' },
-  { step: '04', title: 'Resolve', text: 'Deliver clear, evidence-led findings and practical options for disciplinary, regulatory or remedial action.' },
+  { step: '01', title: 'Assess', text: 'Understand the allegations, circumstances, and scope of the investigation.' },
+  { step: '02', title: 'Investigate', text: 'Examine evidence, review records, and engage relevant stakeholders.' },
+  { step: '03', title: 'Establish Findings', text: 'Analyze the evidence and document objective, defensible findings.' },
+  { step: '04', title: 'Inform Action', text: 'Provide insights to support appropriate organizational, disciplinary, or regulatory responses.' },
 ]
 
 const advisoryAreas = [
@@ -137,10 +137,10 @@ const advisoryAreas = [
 ]
 
 const advisoryApproach = [
-  { step: '01', title: 'Understand', text: 'Establish the circumstances, context and implications of the challenge.' },
-  { step: '02', title: 'Evaluate', text: 'Assess options, risks, stakeholder interests and potential consequences.' },
-  { step: '03', title: 'Advise', text: "Develop a considered course of action aligned with the organisation's circumstances and interests." },
-  { step: '04', title: 'Navigate', text: 'Support decision-makers through implementation, engagement and evolving developments.' },
+  { step: '01', title: 'Understand', text: 'Establish the circumstances, context, and implications of the challenge.' },
+  { step: '02', title: 'Evaluate', text: 'Assess options, risks, stakeholder interests, and potential consequences.' },
+  { step: '03', title: 'Advise', text: "Develop a considered course of action aligned with the organization's circumstances and interests." },
+  { step: '04', title: 'Navigate', text: 'Support decision-makers through implementation, engagement, and evolving developments.' },
 ]
 
 const servicePageContent = {
@@ -195,7 +195,7 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
               <p className="small-title mb-5 text-[#FF9933]">Parametric GC capabilities</p>
               <h1 className="max-w-[12ch] text-sand" style={{ fontSize: 'clamp(3.5rem,7vw,7.5rem)', lineHeight: '0.92', letterSpacing: '-0.055em' }}>Governance</h1>
               <p className="mt-7 max-w-[43rem] text-sand/90" style={{ fontSize: 'clamp(1.25rem,2vw,1.75rem)', lineHeight: '1.35' }}>
-                Stronger governance. Greater organisational accountability.
+                Stronger governance. Greater organizational accountability.
               </p>
             </AnimatedSection>
           </div>
@@ -205,16 +205,16 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
           <div className="mx-auto max-w-[1459px]">
             <AnimatedSection>
               <div className="grid items-start gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
-                <p className="small-title text-navy/60">Governance shaped for scrutiny</p>
+                <h2 className="max-w-[12ch] text-[clamp(1.35rem,2vw,2rem)] font-semibold leading-[1.15] tracking-[-0.03em] text-navy">
+                  Stronger governance.<br />
+                  Greater organizational accountability.
+                </h2>
                 <div className="max-w-[48rem] space-y-6">
                   <p className="text-[clamp(1.35rem,2vw,2rem)] leading-[1.35] tracking-[-0.02em]">
-                    Governance is shaped by the decisions an organisation makes consistently, particularly when those decisions are subject to scrutiny.
+                    Governance is shaped by the decisions an organization makes consistently, particularly when those decisions are subject to scrutiny. Effective governance requires more than policies and procedures; it demands structures, controls, and practices that reflect how an organization operates and provide a sound basis for accountability.
                   </p>
                   <p>
-                    Effective governance requires more than policies and procedures; it demands structures, controls and practices that reflect how an organisation operates and provide a sound basis for accountability.
-                  </p>
-                  <p>
-                    Parametric Global Consulting advises businesses and institutions on the governance frameworks, policies and compliance programmes needed to manage risk, meet regulatory expectations and strengthen organisational oversight.
+                    Parametric Global Consulting advises businesses and institutions on the governance frameworks, policies, and compliance programs needed to manage risk, meet regulatory expectations, and strengthen organizational oversight. We combine legal, investigative, and compliance expertise with an understanding of organizational dynamics to help clients develop practical frameworks that are fit for purpose and capable of withstanding scrutiny.
                   </p>
                 </div>
               </div>
@@ -256,11 +256,11 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
             <AnimatedSection>
               <div className="mb-14 grid items-end gap-6 lg:grid-cols-[1fr_0.75fr]">
                 <div>
-                  <p className="small-title mb-4 text-navy/60">Our approach</p>
+                  <p className="small-title mb-4 text-navy/60">Our Approach</p>
                   <h2 className="max-w-[14ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">From assessment to stronger governance</h2>
                 </div>
                 <p className="max-w-[38rem] lg:justify-self-end">
-                  We work alongside leadership teams, boards and compliance functions to ensure governance frameworks are grounded in the realities of the organisations they are designed to serve.
+                  We work alongside leadership teams, boards and compliance functions to ensure governance frameworks are grounded in the realities of the organizations they are designed to serve.
                 </p>
               </div>
             </AnimatedSection>
@@ -306,7 +306,7 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
             <div className="mx-auto flex max-w-[1459px] flex-col items-start justify-between gap-10 border-t border-white/20 pt-10 lg:flex-row lg:items-end">
               <div>
                 <p className="small-title mb-5 text-[#FF9933]">Strengthen your governance framework</p>
-                <h2 className="max-w-[18ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">Ensure your structures, controls and practices work as intended.</h2>
+                <h2 className="max-w-[18ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">Governance is only as strong as the systems, controls and behaviours that uphold it.</h2>
               </div>
               <Link href="/contact" className="button-primary shrink-0 border-[#FF9933] text-[#FF9933]">
                 Speak to our team
@@ -341,16 +341,16 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
           <div className="mx-auto max-w-[1459px]">
             <AnimatedSection>
               <div className="grid items-start gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
-                <p className="small-title text-navy/60">Facts established with integrity</p>
+                <h2 className="max-w-[12ch] text-[clamp(1.35rem,2vw,2rem)] font-semibold leading-[1.15] tracking-[-0.03em] text-navy">
+                  Independent investigations.<br />
+                  Defensible findings
+                </h2>
                 <div className="max-w-[48rem] space-y-6">
                   <p className="text-[clamp(1.35rem,2vw,2rem)] leading-[1.35] tracking-[-0.02em]">
-                    Complex organisational decisions require a clear understanding of the facts and the context in which concerns arise.
+                    When allegations of fraud, corruption, money laundering or other forms of economic crime emerge, the credibility of an organisation&apos;s response is as important as the outcome itself. Establishing the facts requires more than examining evidence; it demands independence, sound judgement and a thorough understanding of the circumstances surrounding each allegation.
                   </p>
                   <p>
-                    Parametric Global Consulting conducts independent investigations that establish facts through evidence rather than assumption. We help boards, senior leaders and organisations respond credibly to allegations involving fraud, misconduct, corruption and sensitive workplace or regulatory concerns.
-                  </p>
-                  <p>
-                    Drawing on investigative insight, regulatory understanding and commercial judgement, we combine forensic analysis with careful engagement to deliver findings that withstand internal, legal and regulatory examination.
+                    Parametric Global Consulting conducts independent investigations into sensitive and complex organisational matters. Bringing together expertise in economic crime law, law enforcement, forensic accounting and compliance, our practitioners establish the facts through rigorous, evidence-led processes and deliver findings that can withstand internal, regulatory and legal scrutiny.
                   </p>
                 </div>
               </div>
@@ -392,11 +392,11 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
             <AnimatedSection>
               <div className="mb-14 grid items-end gap-6 lg:grid-cols-[1fr_0.75fr]">
                 <div>
-                  <p className="small-title mb-4 text-navy/60">Our approach</p>
-                  <h2 className="max-w-[14ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">From complexity to informed action</h2>
+                  <p className="small-title mb-4 text-navy/60">Our Approach</p>
+                  <h2 className="max-w-[14ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">From allegation to defensible findings</h2>
                 </div>
                 <p className="max-w-[38rem] lg:justify-self-end">
-                  Our process protects evidence, maintains independence and gives decision-makers a clear basis for responding to allegations and organisational risks.
+                  We recognize that sensitive investigations rarely exist in isolation. Understanding the organizational context, stakeholder relationships, and wider implications is often just as important as establishing what happened.
                 </p>
               </div>
             </AnimatedSection>
@@ -441,8 +441,8 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
           <AnimatedSection>
             <div className="mx-auto flex max-w-[1459px] flex-col items-start justify-between gap-10 border-t border-white/20 pt-10 lg:flex-row lg:items-end">
               <div>
-                <p className="small-title mb-5 text-[#FF9933]">Navigate complex organisational decisions</p>
-                <h2 className="max-w-[18ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">Understanding what happened is the first step. Deciding what happens next is just as important.</h2>
+                <p className="small-title mb-5 text-[#FF9933]">Bringing Clarity to Complex Decisions</p>
+                <h2 className="max-w-[18ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">When the stakes are high, the credibility of the process matters as much as the conclusions it produces.</h2>
               </div>
               <Link href="/contact" className="button-primary shrink-0 border-[#FF9933] text-[#FF9933]">
                 Speak to our team
@@ -477,16 +477,15 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
           <div className="mx-auto max-w-[1459px]">
             <AnimatedSection>
               <div className="grid items-start gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
-                <p className="small-title text-navy/60">Independent judgement at critical moments</p>
+                <h2 className="max-w-[12ch] text-[clamp(1.35rem,2vw,2rem)] font-semibold leading-[1.15] tracking-[-0.03em] text-navy">
+                  Independent advice for complex organizational decisions.
+                </h2>
                 <div className="max-w-[48rem] space-y-6">
                   <p className="text-[clamp(1.35rem,2vw,2rem)] leading-[1.35] tracking-[-0.02em]">
-                    The most consequential decisions organisations face often extend beyond a single investigation or policy review.
+                    The most consequential decisions organizations face often extend beyond a single investigation or policy review. They involve wider considerations around reputation, stakeholder confidence, regulatory relationships, and the long-term interests of the organization.
                   </p>
                   <p>
-                    Parametric Global Consulting provides independent strategic advice to leadership teams and boards navigating complex situations. Wider considerations can include reputation, stakeholder confidence, regulatory relationships and the long-term interests of the organisation.
-                  </p>
-                  <p>
-                    Drawing on investigative insight, regulatory understanding and commercial judgement, we help decision-makers understand the implications of their circumstances, evaluate their options and determine an appropriate course of action.
+                    Parametric Global Consulting provides independent strategic advice to leadership teams and boards navigating complex situations. Drawing on investigative insight, regulatory understanding, and commercial judgment, we help decision-makers understand the implications of their circumstances, evaluate their options, and determine an appropriate course of action.
                   </p>
                 </div>
               </div>
@@ -528,11 +527,11 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
             <AnimatedSection>
               <div className="mb-14 grid items-end gap-6 lg:grid-cols-[1fr_0.75fr]">
                 <div>
-                  <p className="small-title mb-4 text-navy/60">Our approach</p>
+                  <p className="small-title mb-4 text-navy/60">Our Approach</p>
                   <h2 className="max-w-[14ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">From complexity to informed action</h2>
                 </div>
                 <p className="max-w-[38rem] lg:justify-self-end">
-                  Complex organisational challenges rarely have straightforward answers. The right course of action requires an understanding of the facts, the regulatory and commercial environment, stakeholder interests and potential consequences.
+                  We recognize that complex organizational challenges rarely have straightforward answers. The right course of action requires an understanding of the facts, the regulatory and commercial environment, the interests of relevant stakeholders, and the potential consequences of each decision.
                 </p>
               </div>
             </AnimatedSection>
@@ -577,8 +576,8 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
           <AnimatedSection>
             <div className="mx-auto flex max-w-[1459px] flex-col items-start justify-between gap-10 border-t border-white/20 pt-10 lg:flex-row lg:items-end">
               <div>
-                <p className="small-title mb-5 text-[#FF9933]">Navigate complex organisational decisions</p>
-                <h2 className="max-w-[18ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">Deciding what happens next can be as consequential as understanding what has happened.</h2>
+                <p className="small-title mb-5 text-[#FF9933]">Navigate Complex Organizational Decisions</p>
+                <h2 className="max-w-[18ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">When sensitive issues emerge, deciding what happens next can be as consequential as understanding what has happened.</h2>
               </div>
               <Link href="/contact" className="button-primary shrink-0 border-[#FF9933] text-[#FF9933]">
                 Speak to our team
@@ -620,13 +619,15 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
           <div className="mx-auto max-w-[1459px]">
             <AnimatedSection>
               <div className="grid items-start gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
-                <p className="small-title text-navy/60">Training that turns knowledge into capability</p>
+                <h2 className="max-w-[12ch] text-[clamp(1.35rem,2vw,2rem)] font-semibold leading-[1.15] tracking-[-0.03em] text-navy">
+                  Building the capabilities to manage risk and strengthen accountability.
+                </h2>
                 <div className="max-w-[48rem] space-y-6">
                   <p className="text-[clamp(1.35rem,2vw,2rem)] leading-[1.35] tracking-[-0.02em]">
-                    Effective governance and compliance depend not only on the frameworks organisations establish, but also on the knowledge and capabilities of the people responsible for putting them into practice.
+                    Effective governance and compliance depend not only on the frameworks organizations establish but also on the knowledge and capabilities of the people responsible for putting them into practice.
                   </p>
                   <p>
-                    Parametric Global Consulting designs and delivers practical training programmes that equip organisations and their people with the skills, knowledge and judgement needed to manage complex risks, conduct effective investigations and strengthen compliance and governance functions.
+                    Parametric Global Consulting designs and delivers practical training programmes that equip organizations and their people with the skills, knowledge, and judgement needed to manage complex risks, conduct effective investigations and strengthen compliance and governance functions.
                   </p>
                   <p>
                     Drawing on experience across law, investigations, forensic accounting, compliance and regulatory environments, we translate specialist knowledge into relevant, practical learning that reflects the challenges organisations face.
@@ -671,12 +672,17 @@ export default async function ExpertisePage({ params }: { params: Promise<{ slug
             <AnimatedSection>
               <div className="mb-14 grid items-end gap-6 lg:grid-cols-[1fr_0.75fr]">
                 <div>
-                  <p className="small-title mb-4 text-navy/60">Our approach</p>
+                  <p className="small-title mb-4 text-navy/60">Our Approach</p>
                   <h2 className="max-w-[14ch] text-[clamp(2.25rem,4vw,4.5rem)] leading-[1.02] tracking-[-0.04em]">From knowledge to capability</h2>
                 </div>
-                <p className="max-w-[38rem] lg:justify-self-end">
-                  We believe effective training should go beyond transferring knowledge. It should help participants understand how to apply what they learn within the realities of their roles and organisations.
-                </p>
+                <div className="max-w-[38rem] space-y-5 lg:justify-self-end">
+                  <p>
+                    We believe effective training should go beyond transferring knowledge. It should help participants understand how to apply what they learn within the realities of their roles and organisations.
+                  </p>
+                  <p>
+                    Our programmes are designed around the specific needs, operating environments and risk exposures of each client. We combine specialist instruction with practical scenarios, interactive discussions and relevant case examples to encourage active participation and real-world application.
+                  </p>
+                </div>
               </div>
             </AnimatedSection>
 
