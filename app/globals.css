@@ -175,6 +175,11 @@ h6 {
   font-family: var(--font-montserrat), sans-serif !important;
 }
 
+h1,
+h2 {
+  font-weight: 700 !important;
+}
+
 ::selection {
   background: var(--text-color);
   color: var(--bg-color);

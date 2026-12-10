@@ -62,7 +62,7 @@ export default function ServiceDisciplines() {
 
   return (
     <section ref={sectionRef} className="border-t border-white/20 pt-10">
-      <h2 className="max-w-[12em] text-[clamp(2.25rem,4vw,4.5rem)] font-light leading-[1.02] tracking-[-0.04em] text-white">
+      <h2 className="max-w-[12em] text-[clamp(2.25rem,4vw,4.5rem)] font-bold leading-[1.02] tracking-[-0.04em] text-white">
         One Organisation.
         <br />
         <span className="text-[#FF9933]">Four interconnected disciplines.</span>

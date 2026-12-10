@@ -93,7 +93,7 @@ export default async function Home() {
       <section className="relative isolate overflow-hidden bg-[#fff7e6] px-[var(--side-padding)] py-[clamp(3.25rem,5vw,5.75rem)]">
         <div className="relative z-10 mx-auto max-w-[1526px]">
           <AnimatedSection className="mb-8 sm:mb-10">
-            <h2 className="mb-5 px-4 text-[clamp(1.45rem,1.7vw,2rem)] font-semibold uppercase leading-tight tracking-[0.02em] text-[#250238]">
+            <h2 className="mb-5 px-4 text-[clamp(1.45rem,1.7vw,2rem)] font-bold uppercase leading-tight tracking-[0.02em] text-[#250238]">
               News &amp; Briefings
             </h2>
             <div className="h-px w-full bg-[#ff6a1a]" />
