@@ -20,7 +20,7 @@ export default function TrustedByMultinationals() {
 
         <div className="grid items-start gap-8 lg:grid-cols-[450px_minmax(0,1fr)] lg:gap-20">
           <AnimatedSection>
-            <h2 className="max-w-none whitespace-nowrap text-white" style={{
+            <h2 className="max-w-none whitespace-normal text-white lg:whitespace-nowrap" style={{
               fontFamily: 'var(--font-effra), sans-serif',
               fontWeight: 300,
               fontStyle: 'normal',
