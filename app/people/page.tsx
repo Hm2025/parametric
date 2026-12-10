@@ -15,7 +15,7 @@ export default function PeoplePage() {
         <div className="relative z-10 mx-auto flex min-h-[64vh] max-w-content flex-col justify-end pb-14 sm:pb-16 lg:min-h-[64vh] lg:pb-20">
           <AnimatedSection>
             <p className="small-title mb-5 text-[#FF9933]">People</p>
-            <h1 className="max-w-[12ch] text-[clamp(3rem,6vw,6.5rem)] font-light leading-[0.96] tracking-[-0.055em] text-sand">
+            <h1 className="max-w-[12ch] text-[clamp(3rem,6vw,6.5rem)] font-bold leading-[0.96] tracking-[-0.055em] text-white">
               Expertise shaped by experience.
             </h1>
             <p className="mt-6 max-w-[38rem] text-lg leading-relaxed text-sand/85 sm:text-xl">

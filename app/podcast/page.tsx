@@ -22,7 +22,7 @@ export default function PodcastPage() {
         <div className="absolute inset-0 opacity-20"><Image src={artworkUrl} alt="" fill className="object-cover" unoptimized /></div>
         <div className="absolute inset-0 bg-navy/80" />
         <div className="relative mx-auto grid max-w-content items-end gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-24">
-          <AnimatedSection><p className="small-title mb-5 text-gold">Podcast</p><h1 className="h1-display max-w-[11em]">The Investigator&apos;s Mindset</h1></AnimatedSection>
+          <AnimatedSection><p className="small-title mb-5 text-gold">Podcast</p><h1 className="h1-display max-w-[11em] font-bold text-white">The Investigator&apos;s Mindset</h1></AnimatedSection>
           <AnimatedSection delay={0.15} className="max-w-xl"><p className="text-lg leading-relaxed text-sand/90 lg:text-xl">A podcast designed to support corporate investigators in achieving excellence in investigations, hosted by anti-corruption expert, economic crime lawyer, former prosecutor, and corporate investigator Lloydette Bai-Marrow.</p></AnimatedSection>
         </div>
       </section>

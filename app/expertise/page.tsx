@@ -24,7 +24,7 @@ export default function ExpertiseIndexPage() {
         <div className="relative z-10 mx-auto flex min-h-[36vh] max-w-content items-end pb-16 lg:pb-24">
           <AnimatedSection delay={1.8}>
             <p className="small-title mb-5 text-white/70">Our Services</p>
-            <h1 className="h1-display max-w-[11em] text-sand">Multidisciplinary expertise for high-consequence decisions</h1>
+            <h1 className="h1-display max-w-[11em] text-white" style={{ fontWeight: 700 }}>Multidisciplinary expertise for high-consequence decisions</h1>
           </AnimatedSection>
         </div>
       </section>

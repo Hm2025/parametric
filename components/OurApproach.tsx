@@ -26,7 +26,7 @@ const principles = [
 ]
 
 export default function OurApproach() {
-  const [activeIndex, setActiveIndex] = useState(-1)
+  const [activeIndex, setActiveIndex] = useState(0)
 
   return (
     <section className="relative isolate overflow-hidden bg-[#250238] px-[var(--side-padding)] py-16 text-white sm:py-20 lg:py-24">

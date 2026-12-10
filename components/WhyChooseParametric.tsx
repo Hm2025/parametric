@@ -70,10 +70,6 @@ export default function WhyChooseParametric() {
     <section className="why-choose-section relative isolate overflow-hidden bg-[#fff7e6] px-[var(--side-padding)] py-16 text-[#250238] sm:py-20 lg:py-24">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-24 -top-32 h-[360px] w-[360px] rounded-full bg-[#FF9933]/20 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
         className="pointer-events-none absolute -bottom-36 -left-24 h-[380px] w-[380px] rounded-full bg-[#6e3a84]/10 blur-3xl"
       />
 
@@ -89,7 +85,7 @@ export default function WhyChooseParametric() {
           <p className="small-title text-[#250238]/55 lg:pb-2">Select a quality to explore</p>
         </div>
 
-        <div className="grid items-start gap-4 sm:grid-cols-2 xl:grid-cols-5">
+        <div className="flex items-start gap-4 overflow-x-auto pb-2 lg:overflow-visible">
           {strengths.map((strength, index) => {
             const isActive = activeIndex === index
             const titleId = `why-choose-title-${index}`
@@ -98,7 +94,7 @@ export default function WhyChooseParametric() {
             return (
               <article
                 key={strength.title}
-                className={`overflow-hidden rounded-[20px] border transition-all duration-300 ${
+                className={`w-[220px] flex-none overflow-hidden rounded-[20px] border transition-all duration-300 lg:w-auto lg:flex-1 ${
                   isActive
                     ? 'border-[#250238] bg-[#250238] text-white shadow-[0_20px_45px_rgba(37,2,56,0.2)]'
                     : 'border-[#250238]/10 bg-white/75 text-[#250238] hover:-translate-y-1 hover:border-[#FF9933]/60 hover:bg-white hover:shadow-[0_16px_36px_rgba(37,2,56,0.1)]'

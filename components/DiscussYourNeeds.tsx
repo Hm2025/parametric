@@ -9,11 +9,6 @@ export default function DiscussYourNeeds() {
             aria-hidden="true"
             className="absolute -right-24 -top-32 h-[360px] w-[360px] rounded-full border border-[#FF9933]/25 transition-transform duration-700 hover:scale-110"
           />
-          <div
-            aria-hidden="true"
-            className="absolute -bottom-24 right-10 h-[260px] w-[260px] rounded-full bg-[#FF9933]/10 blur-3xl"
-          />
-
           <div className="relative grid items-end gap-10 lg:grid-cols-[1.35fr_0.65fr] lg:gap-16">
             <div>
               <p className="small-title mb-5 text-[#FF9933]">Start a Conversation</p>

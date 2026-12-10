@@ -28,7 +28,7 @@ const disciplines = [
 export default function ServiceDisciplines() {
   const sectionRef = useRef<HTMLElement>(null)
   const rowRefs = useRef<(HTMLDivElement | null)[]>([])
-  const [openIndex, setOpenIndex] = useState<number | null>(null)
+  const [openIndex, setOpenIndex] = useState<number | null>(0)
   const [activeIndex, setActiveIndex] = useState(0)
   const [progress, setProgress] = useState(0)
 
@@ -143,26 +143,9 @@ export default function ServiceDisciplines() {
                   <p className="text-[clamp(1rem,1.35vw,1.25rem)] leading-[1.65] text-white/85">
                     {discipline.description}
                   </p>
-                  <button
-                    type="button"
-                    onClick={() => setOpenIndex(null)}
-                    className="h-fit justify-self-start border-b border-[#FF9933] pb-1 text-sm font-semibold uppercase tracking-[0.08em] text-[#FF9933]"
-                  >
-                    Close
-                  </button>
                 </div>
               </div>
             </div>
-
-            {openIndex !== index && (
-              <button
-                type="button"
-                onClick={() => setOpenIndex(index)}
-                className="mt-4 border-b border-[#FF9933] pb-1 text-sm font-semibold text-[#FF9933] sm:ml-[64px]"
-              >
-                Read more…
-              </button>
-            )}
           </div>
         ))}
       </div>

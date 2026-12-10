@@ -38,7 +38,7 @@ export default function AboutPage() {
         </AnimatedSection>
         <div className="relative z-10 mx-auto flex min-h-[544px] max-w-content items-center justify-center px-2 pb-12 text-center lg:min-h-[671px] lg:px-0 lg:pb-20">
           <AnimatedSection delay={1.8}>
-            <h1 className="max-w-[14ch] text-[clamp(2.25rem,4.17vw,5rem)] font-light leading-[1.1] tracking-[0.005em] text-white sm:max-w-none" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+            <h1 className="max-w-[14ch] text-[clamp(2.25rem,4.17vw,5rem)] font-bold leading-[1.1] tracking-[0.005em] text-white sm:max-w-none" style={{ fontFamily: 'var(--font-montserrat), sans-serif' }}>
               <span className="block">Helping organizations navigate</span>
               <span className="block">sensitive, complex decisions with confidence.</span>
             </h1>
@@ -175,7 +175,7 @@ export default function AboutPage() {
                     <h3 className="m-0 max-w-[18ch] text-[clamp(1.25rem,1.35vw,1.375rem)] font-bold leading-[1.18] text-[#160c0c]" style={{ fontFamily: 'var(--font-effra), sans-serif' }}>
                       {value.title}
                     </h3>
-                    <p className="m-0 text-[clamp(1rem,1.05vw,1.25rem)] leading-[1.2] tracking-[0.01em] text-[#160c0c]" style={{ fontFamily: 'Montserrat, sans-serif', fontWeight: 300 }}>
+                    <p className="m-0 text-[clamp(1rem,1.05vw,1.25rem)] leading-[1.2] tracking-[0.01em] text-[#160c0c]" style={{ fontFamily: 'var(--font-montserrat), sans-serif', fontWeight: 300 }}>
                       {value.description}
                     </p>
                   </div>

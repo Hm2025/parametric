@@ -94,7 +94,7 @@ export default function TestimonialsCarousel() {
               type="button"
               onClick={() => scrollByCard(-1)}
               aria-label="Previous testimonial"
-              className="flex h-12 w-12 items-center justify-center rounded-full border border-[#250238]/20 bg-white text-2xl transition hover:border-[#250238] hover:bg-[#250238] hover:text-white"
+              className="flex h-12 w-12 items-center justify-center rounded-full border border-[#250238] bg-[#250238] text-2xl text-white transition hover:bg-[#250238]/90"
             >
               <span aria-hidden="true">‹</span>
             </button>
@@ -102,7 +102,7 @@ export default function TestimonialsCarousel() {
               type="button"
               onClick={() => scrollByCard(1)}
               aria-label="Next testimonial"
-              className="flex h-12 w-12 items-center justify-center rounded-full border border-[#250238]/20 bg-white text-2xl transition hover:border-[#250238] hover:bg-[#250238] hover:text-white"
+              className="flex h-12 w-12 items-center justify-center rounded-full border border-[#250238] bg-[#250238] text-2xl text-white transition hover:bg-[#250238]/90"
             >
               <span aria-hidden="true">›</span>
             </button>

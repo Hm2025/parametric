@@ -20,7 +20,7 @@ export default async function NewsletterPage() {
         <div className="relative mx-auto grid w-full max-w-content items-end gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20">
           <AnimatedSection>
             <p className="small-title mb-6 text-gold">Parametric Insights</p>
-            <h1 className="max-w-[12ch] text-[clamp(3.2rem,7.2vw,7.25rem)] font-light leading-[0.94] tracking-[-0.055em] text-sand">
+            <h1 className="max-w-[12ch] text-[clamp(3.2rem,7.2vw,7.25rem)] font-bold leading-[0.94] tracking-[-0.055em] text-white">
               Newsletter
             </h1>
           </AnimatedSection>

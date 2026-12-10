@@ -200,7 +200,7 @@ export default function Header() {
                         <div className="absolute inset-0 bg-gradient-to-t from-[#160718]/85 via-[#1a061e]/30 to-transparent" />
                         <div className="absolute inset-x-8 bottom-8 z-10">
                           <p className="mb-3 text-[11px] font-medium uppercase tracking-[0.26em] text-white/70">Our services</p>
-                          <p className="max-w-[15rem] text-4xl leading-[0.92] tracking-[-0.05em] text-white" style={{ fontFamily: 'var(--font-effra), sans-serif', fontWeight: 300 }}>
+                          <p className="max-w-[15rem] text-4xl leading-[0.92] tracking-[-0.05em] text-white" style={{ fontFamily: 'var(--font-montserrat), sans-serif', fontWeight: 300 }}>
                             Clarity for the decisions that matter most
                           </p>
                         </div>

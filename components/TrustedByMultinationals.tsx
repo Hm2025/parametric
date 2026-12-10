@@ -18,9 +18,9 @@ export default function TrustedByMultinationals() {
           <div className="mt-4 h-px w-full bg-[#FF9933]" />
         </div>
 
-        <div className="grid items-start gap-8 lg:grid-cols-[450px_minmax(0,1fr)] lg:gap-20">
+        <div className="grid items-start gap-8 lg:grid-cols-[450px_minmax(0,1fr)] lg:gap-24">
           <AnimatedSection>
-            <h2 className="max-w-none whitespace-normal text-white lg:whitespace-nowrap" style={{
+            <h2 className="max-w-none whitespace-normal text-white" style={{
               fontFamily: 'var(--font-effra), sans-serif',
               fontWeight: 300,
               fontStyle: 'normal',

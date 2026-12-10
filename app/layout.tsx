@@ -1,7 +1,14 @@
 import type { Metadata } from 'next'
+import { Montserrat } from 'next/font/google'
 import localFont from 'next/font/local'
 import './globals.css'
 import SiteShell from '@/components/SiteShell'
+
+const montserrat = Montserrat({
+  subsets: ['latin'],
+  variable: '--font-montserrat',
+  display: 'swap',
+})
 
 const effra = localFont({
   src: [
@@ -26,7 +33,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className={`${effra.variable} antialiased`}>
+      <body className={`${montserrat.variable} ${effra.variable} antialiased`}>
         <SiteShell>{children}</SiteShell>
       </body>
     </html>

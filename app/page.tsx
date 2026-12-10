@@ -14,8 +14,8 @@ export default async function Home() {
   return (
     <>
       <section className="relative -mt-[6rem] min-h-screen overflow-hidden bg-navy px-[var(--side-padding)] pt-[6rem] lg:-mt-[8rem] lg:min-h-screen lg:pt-[8rem]">
-        <video autoPlay muted loop playsInline className="absolute inset-0 h-full w-full object-cover object-center opacity-90 scale-[1.08] motion-safe:animate-[slow-pan_20s_ease-in-out_infinite_alternate]">
-          <source src="/herosection.mp4" type="video/mp4" />
+        <video autoPlay muted loop playsInline suppressHydrationWarning className="absolute inset-0 h-full w-full object-cover object-center opacity-90 scale-[1.08] motion-safe:animate-[slow-pan_20s_ease-in-out_infinite_alternate]">
+          <source src="/herosection.mp4" type="video/mp4" suppressHydrationWarning />
         </video>
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(255,153,51,0.18),_transparent_32%),linear-gradient(90deg,rgba(37,2,56,0.72),rgba(37,2,56,0.52),rgba(37,2,56,0.78))]" />
         <div className="cloud cloud-two" />
@@ -24,7 +24,7 @@ export default async function Home() {
         <div className="hero-orb right-[-8%] bottom-[7%] h-80 w-80 bg-[#ffd5a2]/15 blur-3xl" />
         <div className="relative z-10 mx-auto flex min-h-[calc(100vh-6rem)] max-w-content items-center justify-center lg:min-h-[calc(100vh-8rem)]">
           <AnimatedSection className="w-full">
-            <h1 className="mx-auto text-center text-white transition-transform duration-700 hover:scale-[1.01]" style={{ fontFamily: 'Montserrat, sans-serif', fontWeight: 400, fontStyle: 'normal', fontSize: '80px', lineHeight: '112%', letterSpacing: '-0.01em', textAlign: 'center' }}>
+            <h1 className="mx-auto text-center text-white transition-transform duration-700 hover:scale-[1.01]" style={{ fontFamily: 'var(--font-montserrat), sans-serif', fontWeight: 700, fontStyle: 'normal', fontSize: '80px', lineHeight: '112%', letterSpacing: '-0.01em', textAlign: 'center' }}>
               <span className="block">Bringing clarity to complexity.</span>
               <span className="block">Enabling better decisions.</span>
             </h1>
@@ -43,7 +43,7 @@ export default async function Home() {
 
           <div className="grid min-w-0 items-start gap-8 lg:grid-cols-2 lg:gap-x-10 lg:gap-y-10 2xl:grid-cols-[363px_480px_478px] 2xl:justify-between 2xl:gap-0 2xl:pl-[18px] 2xl:pt-[47px]">
             <AnimatedSection className="min-w-0 lg:col-span-2 2xl:col-span-1">
-              <h3 className="m-0 max-w-[363px] text-[clamp(2rem,2.08vw,2.5rem)] font-normal leading-[1.35] tracking-[0.02em] text-[#250238] 2xl:text-[40px]" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+              <h3 className="m-0 max-w-[363px] text-[clamp(2rem,2.08vw,2.5rem)] font-bold leading-[1.35] tracking-[0.02em] text-[#250238] 2xl:text-[40px]" style={{ fontFamily: 'var(--font-montserrat), sans-serif' }}>
                 <span className="block">Establishing facts.</span>
                 <span className="block">Enabling decisions.</span>
                 <span className="block">Strengthening organizations.</span>
@@ -90,9 +90,7 @@ export default async function Home() {
 
       <WhatSetsUsApart />
 
-      <section className="relative isolate overflow-hidden bg-gradient-to-br from-[#f4d0b1] via-[#ead7e7] to-[#c8c8e5] px-[var(--side-padding)] py-[clamp(3.25rem,5vw,5.75rem)]">
-        <div aria-hidden="true" className="pointer-events-none absolute -left-28 -top-20 h-[26rem] w-[26rem] rounded-full bg-[#FF9933]/25 blur-3xl" />
-        <div aria-hidden="true" className="pointer-events-none absolute -bottom-32 -right-24 h-[28rem] w-[28rem] rounded-full bg-[#6e3a84]/20 blur-3xl" />
+      <section className="relative isolate overflow-hidden bg-[#fff7e6] px-[var(--side-padding)] py-[clamp(3.25rem,5vw,5.75rem)]">
         <div className="relative z-10 mx-auto max-w-[1526px]">
           <AnimatedSection className="mb-8 sm:mb-10">
             <h2 className="mb-5 px-4 text-[clamp(1.45rem,1.7vw,2rem)] font-semibold uppercase leading-tight tracking-[0.02em] text-[#250238]">

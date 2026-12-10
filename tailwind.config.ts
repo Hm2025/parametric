@@ -15,7 +15,7 @@ const config: Config = {
         'extra-light-gray': '#ffffff',
       },
       fontFamily: {
-        sans: ['Effra', 'Neue Haas Grotesk Display', 'Helvetica', 'Arial', 'sans-serif'],
+        sans: ['var(--font-montserrat)', 'sans-serif'],
         serif: ['Georgia', 'Cambria', 'Times New Roman', 'serif'],
       },
       maxWidth: {

@@ -20,7 +20,7 @@ export default function ContactPage() {
         <div className="relative mx-auto grid w-full max-w-content items-end gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:gap-20">
           <AnimatedSection>
             <p className="small-title mb-6 text-gold">Contact Parametric</p>
-            <h1 className="max-w-[13ch] text-[clamp(3.2rem,7.2vw,7.25rem)] font-light leading-[0.94] tracking-[-0.055em] text-sand">
+            <h1 className="max-w-[13ch] text-[clamp(3.2rem,7.2vw,7.25rem)] font-bold leading-[0.94] tracking-[-0.055em] text-white">
               Let&apos;s start a conversation.
             </h1>
             <p className="contact-description mt-7 max-w-[42rem] text-sand/80">

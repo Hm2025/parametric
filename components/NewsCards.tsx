@@ -43,7 +43,7 @@ export default function NewsCards({
                 <p className={`small-title text-gold ${variant === 'archive' ? 'rounded-full bg-[#fff3df] px-3 py-1' : ''}`}>{article.category}</p>
                 <p className="small-title text-navy/50">{formatNewsDate(article.publishedAt)}</p>
               </div>
-              <h2 className={`h2-display mb-4 text-navy transition-colors group-hover:text-gold ${variant === 'archive' ? 'news-card-title' : ''}`}>{article.title}</h2>
+              <h2 className={`h2-display mb-4 font-semibold text-navy transition-colors group-hover:text-gold ${variant === 'archive' ? 'news-card-title' : ''}`}>{article.title}</h2>
               <p className={`mb-6 flex-1 text-sm leading-relaxed text-navy/70 ${variant === 'archive' ? 'news-card-excerpt' : ''}`}>{article.excerpt}</p>
               <span className="small-title inline-flex items-center gap-3 text-navy transition-colors group-hover:text-gold">
                 Read more

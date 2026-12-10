@@ -67,9 +67,7 @@ export default function WhatSetsUsApart() {
   const [activeIndex, setActiveIndex] = useState(0)
 
   return (
-    <section className="relative isolate overflow-hidden bg-[#250238] px-[var(--side-padding)] py-16 text-white sm:py-20 lg:py-24">
-      <div aria-hidden="true" className="pointer-events-none absolute -left-24 top-16 h-72 w-72 rounded-full bg-[#FF9933]/20 blur-3xl" />
-      <div aria-hidden="true" className="pointer-events-none absolute -bottom-36 -right-20 h-[26rem] w-[26rem] rounded-full bg-[#9a6bb2]/25 blur-3xl" />
+    <section className="relative isolate overflow-hidden bg-[#250238] px-[var(--side-padding)] pt-16 pb-24 text-white sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32">
       <div className="relative z-10 mx-auto max-w-[1440px]">
         <div className="mb-12 flex flex-col gap-8 border-b border-white/20 pb-8 sm:mb-14 lg:flex-row lg:items-end lg:justify-between">
           <div>
@@ -78,7 +76,7 @@ export default function WhatSetsUsApart() {
               What Sets ParametricGC Apart
             </h2>
           </div>
-          <p className="max-w-[35rem] text-[clamp(1.05rem,1.25vw,1.25rem)] leading-[1.65] text-white/75 lg:text-right">
+          <p className="max-w-[35rem] text-[clamp(1.05rem,1.25vw,1.25rem)] leading-[1.65] text-white/75">
             Five qualities that shape how we work and the value we bring.
           </p>
         </div>
