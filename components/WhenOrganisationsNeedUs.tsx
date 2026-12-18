@@ -1,5 +1,6 @@
 'use client'
 
+import Image from 'next/image'
 import { useState } from 'react'
 
 const needs = [
@@ -39,6 +40,15 @@ export default function WhenOrganisationsNeedUs() {
             <p className="max-w-[34rem] text-[clamp(1.05rem,1.25vw,1.25rem)] leading-[1.65] text-[#250238]/75">
               We support organizations when complex issues, sensitive allegations, and critical decisions demand independent expertise and experienced judgment.
             </p>
+            <div className="relative mt-8 aspect-[4/3] max-w-[34rem] overflow-hidden">
+              <Image
+                src="/images/Strategic-Consulting-Services-1.webp"
+                alt="Professionals in a strategic consulting meeting"
+                fill
+                sizes="(min-width: 1024px) 31vw, 100vw"
+                className="object-cover"
+              />
+            </div>
           </div>
 
           <div className="border-t border-[#250238]/15">
