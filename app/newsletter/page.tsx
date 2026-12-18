@@ -81,17 +81,16 @@ export default async function NewsletterPage() {
                         aria-label={`Open ${newsletter.title} PDF`}
                         className="block"
                       >
-                        <div className="relative aspect-[3/4] overflow-hidden bg-navy/10">
+                        <div className="relative aspect-[3/4] overflow-hidden bg-white">
                           {newsletter.coverImageUrl && (
                             <Image
                               src={newsletter.coverImageUrl}
                               alt=""
                               fill
                               sizes="(min-width: 1280px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                              className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                              className="object-contain transition-transform duration-700 ease-out group-hover:scale-[1.02]"
                             />
                           )}
-                          <div className="absolute inset-0 bg-gradient-to-t from-navy/45 via-transparent to-transparent opacity-40 transition-opacity duration-500 group-hover:opacity-15" />
                           <span className="absolute bottom-4 right-4 flex h-11 w-11 items-center justify-center rounded-full bg-white text-navy shadow-md transition-all duration-300 group-hover:bg-[#FF9933]">
                             <span aria-hidden="true" className="text-lg">↗</span>
                           </span>
